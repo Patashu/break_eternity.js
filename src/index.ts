@@ -44,9 +44,9 @@ const critical_headers = [2, Math.E, 3, 4, 5, 6, 7, 8, 9, 10];
 const critical_tetr_values = [
   [
     // Base 2 (using http://myweb.astate.edu/wpaulsen/tetcalc/tetcalc.html )
-    1, 1.0891180521811202527, 1.1789767925673958433, 1.2701455431742086633, 1.3632090180450091941,
-    1.4587818160364217007, 1.5575237916251418333, 1.6601571006859253673, 1.7674858188369780435, 1.8804192098842727359,
-    2,
+    1, 1.0891180521811202527, 1.1789767925673958433, 1.2701455431742086633,
+    1.3632090180450091941, 1.4587818160364217007, 1.5575237916251418333,
+    1.6601571006859253673, 1.7674858188369780435, 1.8804192098842727359, 2,
   ],
   [
     // Base E (using http://myweb.astate.edu/wpaulsen/tetcalc/tetcalc.html )
@@ -55,68 +55,68 @@ const critical_tetr_values = [
     1.2310389249316089299, //0.2
     1.3583836963111376089, //0.3
     1.4960519303993531879, //0.4
-    1.6463542337511945810, //0.5
+    1.646354233751194581, //0.5
     1.8121385357018724464, //0.6
     1.9969713246183068478, //0.7
-    2.2053895545527544330, //0.8
+    2.205389554552754433, //0.8
     2.4432574483385252544, //0.9
     Math.E, //1.0
   ],
   [
     // Base 3
-    1, 1.1187738849693603, 1.2464963939368214, 1.38527004705667, 1.5376664685821402,
-    1.7068895236551784, 1.897001227148399, 2.1132403089001035, 2.362480153784171,
-    2.6539010333870774, 3,
+    1, 1.1187738849693603, 1.2464963939368214, 1.38527004705667,
+    1.5376664685821402, 1.7068895236551784, 1.897001227148399,
+    2.1132403089001035, 2.362480153784171, 2.6539010333870774, 3,
   ],
   [
     // Base 4
-    1, 1.1367350847096405, 1.2889510672956703, 1.4606478703324786, 1.6570295196661111,
-    1.8850062585672889, 2.1539465047453485, 2.476829779693097, 2.872061932789197,
-    3.3664204535587183, 4,
+    1, 1.1367350847096405, 1.2889510672956703, 1.4606478703324786,
+    1.6570295196661111, 1.8850062585672889, 2.1539465047453485,
+    2.476829779693097, 2.872061932789197, 3.3664204535587183, 4,
   ],
   [
     // Base 5
-    1, 1.1494592900767588, 1.319708228183931, 1.5166291280087583, 1.748171114438024,
-    2.0253263297298045, 2.3636668498288547, 2.7858359149579424, 3.3257226212448145,
-    4.035730287722532, 5,
+    1, 1.1494592900767588, 1.319708228183931, 1.5166291280087583,
+    1.748171114438024, 2.0253263297298045, 2.3636668498288547,
+    2.7858359149579424, 3.3257226212448145, 4.035730287722532, 5,
   ],
   [
     // Base 6
-    1, 1.159225940787673, 1.343712473580932, 1.5611293155111927, 1.8221199554561318,
-    2.14183924486326, 2.542468319282638, 3.0574682501653316, 3.7390572020926873, 4.6719550537360774,
-    6,
+    1, 1.159225940787673, 1.343712473580932, 1.5611293155111927,
+    1.8221199554561318, 2.14183924486326, 2.542468319282638, 3.0574682501653316,
+    3.7390572020926873, 4.6719550537360774, 6,
   ],
   [
     // Base 7
-    1, 1.1670905356972596, 1.3632807444991446, 1.5979222279405536, 1.8842640123816674,
-    2.2416069644878687, 2.69893426559423, 3.3012632110403577, 4.121250340630164, 5.281493033448316,
-    7,
+    1, 1.1670905356972596, 1.3632807444991446, 1.5979222279405536,
+    1.8842640123816674, 2.2416069644878687, 2.69893426559423,
+    3.3012632110403577, 4.121250340630164, 5.281493033448316, 7,
   ],
   [
     // Base 8
-    1, 1.1736630594087796, 1.379783782386201, 1.6292821855668218, 1.9378971836180754,
-    2.3289975651071977, 2.8384347394720835, 3.5232708454565906, 4.478242031114584,
-    5.868592169644505, 8,
+    1, 1.1736630594087796, 1.379783782386201, 1.6292821855668218,
+    1.9378971836180754, 2.3289975651071977, 2.8384347394720835,
+    3.5232708454565906, 4.478242031114584, 5.868592169644505, 8,
   ],
   [
     // Base 9
-    1, 1.1793017514670474, 1.394054150657457, 1.65664127441059, 1.985170999970283,
-    2.4069682290577457, 2.9647310119960752, 3.7278665320924946, 4.814462547283592,
-    6.436522247411611, 9,
+    1, 1.1793017514670474, 1.394054150657457, 1.65664127441059,
+    1.985170999970283, 2.4069682290577457, 2.9647310119960752,
+    3.7278665320924946, 4.814462547283592, 6.436522247411611, 9,
   ],
   [
     // Base 10 (using http://myweb.astate.edu/wpaulsen/tetcalc/tetcalc.html )
-    1, 1.1840100246247336579, 1.4061375836156954169, 1.6802272208863963918, 2.026757028388618927,
-    2.4770056063449647580, 3.0805252717554819987, 3.9191964192627283911, 5.1351528408331864230,
-    6.9899611795347148455, 10,
+    1, 1.1840100246247336579, 1.4061375836156954169, 1.6802272208863963918,
+    2.026757028388618927, 2.477005606344964758, 3.0805252717554819987,
+    3.9191964192627283911, 5.135152840833186423, 6.9899611795347148455, 10,
   ],
 ];
 const critical_slog_values = [
   [
     // Base 2
-    -1, -0.9194161097107025, -0.8335625019330468, -0.7425599821143978, -0.6466611521029437,
-    -0.5462617907227869, -0.4419033816638769, -0.3342645487554494, -0.224140440909962,
-    -0.11241087890006762, 0,
+    -1, -0.9194161097107025, -0.8335625019330468, -0.7425599821143978,
+    -0.6466611521029437, -0.5462617907227869, -0.4419033816638769,
+    -0.3342645487554494, -0.224140440909962, -0.11241087890006762, 0,
   ],
   [
     // Base E
@@ -134,51 +134,51 @@ const critical_slog_values = [
   ],
   [
     // Base 3
-    -1, -0.9021579584316141, -0.8005762598234203, -0.6964780623319391, -0.5911906810998454,
-    -0.486050182576545, -0.3823089430815083, -0.28106046722897615, -0.1831906535795894,
-    -0.08935809204418144, 0,
+    -1, -0.9021579584316141, -0.8005762598234203, -0.6964780623319391,
+    -0.5911906810998454, -0.486050182576545, -0.3823089430815083,
+    -0.28106046722897615, -0.1831906535795894, -0.08935809204418144, 0,
   ],
   [
     // Base 4
-    -1, -0.8917227442365535, -0.781258746326964, -0.6705130326902455, -0.5612813129406509,
-    -0.4551067709033134, -0.35319256652135966, -0.2563741554088552, -0.1651412821106526,
-    -0.0796919581982668, 0,
+    -1, -0.8917227442365535, -0.781258746326964, -0.6705130326902455,
+    -0.5612813129406509, -0.4551067709033134, -0.35319256652135966,
+    -0.2563741554088552, -0.1651412821106526, -0.0796919581982668, 0,
   ],
   [
     // Base 5
-    -1, -0.8843387974366064, -0.7678744063886243, -0.6529563724510552, -0.5415870994657841,
-    -0.4352842206588936, -0.33504449124791424, -0.24138853420685147, -0.15445285440944467,
-    -0.07409659641336663, 0,
+    -1, -0.8843387974366064, -0.7678744063886243, -0.6529563724510552,
+    -0.5415870994657841, -0.4352842206588936, -0.33504449124791424,
+    -0.24138853420685147, -0.15445285440944467, -0.07409659641336663, 0,
   ],
   [
     // Base 6
-    -1, -0.8786709358426346, -0.7577735191184886, -0.6399546189952064, -0.527284921869926,
-    -0.4211627631006314, -0.3223479611761232, -0.23107655627789858, -0.1472057700818259,
-    -0.07035171210706326, 0,
+    -1, -0.8786709358426346, -0.7577735191184886, -0.6399546189952064,
+    -0.527284921869926, -0.4211627631006314, -0.3223479611761232,
+    -0.23107655627789858, -0.1472057700818259, -0.07035171210706326, 0,
   ],
   [
     // Base 7
-    -1, -0.8740862815291583, -0.7497032990976209, -0.6297119746181752, -0.5161838335958787,
-    -0.41036238255751956, -0.31277212146489963, -0.2233976621705518, -0.1418697367979619,
-    -0.06762117662323441, 0,
+    -1, -0.8740862815291583, -0.7497032990976209, -0.6297119746181752,
+    -0.5161838335958787, -0.41036238255751956, -0.31277212146489963,
+    -0.2233976621705518, -0.1418697367979619, -0.06762117662323441, 0,
   ],
   [
     // Base 8
-    -1, -0.8702632331800649, -0.7430366914122081, -0.6213373075161548, -0.5072025698095242,
-    -0.40171437727184167, -0.30517930701410456, -0.21736343968190863, -0.137710238299109,
-    -0.06550774483471955, 0,
+    -1, -0.8702632331800649, -0.7430366914122081, -0.6213373075161548,
+    -0.5072025698095242, -0.40171437727184167, -0.30517930701410456,
+    -0.21736343968190863, -0.137710238299109, -0.06550774483471955, 0,
   ],
   [
     // Base 9
-    -1, -0.8670016295947213, -0.7373984232432306, -0.6143173985094293, -0.49973884395492807,
-    -0.394584953527678, -0.2989649949848695, -0.21245647317021688, -0.13434688362382652,
-    -0.0638072667348083, 0,
+    -1, -0.8670016295947213, -0.7373984232432306, -0.6143173985094293,
+    -0.49973884395492807, -0.394584953527678, -0.2989649949848695,
+    -0.21245647317021688, -0.13434688362382652, -0.0638072667348083, 0,
   ],
   [
     // Base 10
-    -1, -0.8641642839543857, -0.732534623168535, -0.6083127477059322, -0.4934049257184696,
-    -0.3885773075899922, -0.29376029055315767, -0.2083678561173622, -0.13155653399373268,
-    -0.062401588652553186, 0,
+    -1, -0.8641642839543857, -0.732534623168535, -0.6083127477059322,
+    -0.4934049257184696, -0.3885773075899922, -0.29376029055315767,
+    -0.2083678561173622, -0.13155653399373268, -0.062401588652553186, 0,
   ],
 ];
 
@@ -204,11 +204,35 @@ let ME_NN = function ME_NN(mantissa: number, exponent: number) {
   return Decimal.fromMantissaExponent_noNormalize(mantissa, exponent);
 };
 
-const decimalPlaces = function decimalPlaces(value: number, places: number): number {
+const decimalPlaces = function decimalPlaces(
+  value: number,
+  places: number,
+): number {
   const len = places + 1;
   const numDigits = Math.ceil(Math.log10(Math.abs(value)));
-  const rounded = Math.round(value * Math.pow(10, len - numDigits)) * Math.pow(10, numDigits - len);
+  const rounded =
+    Math.round(value * Math.pow(10, len - numDigits)) *
+    Math.pow(10, numDigits - len);
   return parseFloat(rounded.toFixed(Math.max(len - numDigits, 0)));
+};
+
+/**
+ * Formats a mantissa rounded to the given number of decimal places, followed by the exponent.
+ * The exponent is already an integer, so it is printed as-is rather than rounded.
+ * If rounding pushes the mantissa to 10 (e.g. 9.99e19 at 0 places), it carries into the exponent (1e20).
+ */
+const mantissaExponentWithDecimalPlaces = function (
+  mantissa: number,
+  exponent: number,
+  places: number,
+): string {
+  let roundedMantissa = decimalPlaces(mantissa, places);
+  let roundedExponent = exponent;
+  if (Math.abs(roundedMantissa) >= 10) {
+    roundedMantissa = decimalPlaces(roundedMantissa / 10, places);
+    roundedExponent += 1;
+  }
+  return roundedMantissa + "e" + roundedExponent;
 };
 
 const f_maglog10 = function (n: number) {
@@ -278,14 +302,13 @@ const f_lambertw = function (z: number, tol = 1e-10, principal = true): number {
     if (z === 1) {
       return OMEGA;
     }
-  
+
     if (z < 10) {
       w = 0;
     } else {
       w = Math.log(z) - Math.log(Math.log(z));
     }
-  }
-  else {
+  } else {
     if (z === 0) return -Infinity;
 
     if (z <= -0.1) {
@@ -328,23 +351,24 @@ function d_lambertw(z: Decimal, tol = 1e-10, principal = true): Decimal {
       //Split out this case because the asymptotic series blows up
       return Decimal.fromNumber(OMEGA);
     }
-  
+
     //Get an initial guess for Halley's method
-    w = Decimal.ln(z);  
-  }
-  else {
+    w = Decimal.ln(z);
+  } else {
     if (z.eq(Decimal.dZero)) {
-        return new Decimal(Decimal.dNegInf);
-      }
+      return new Decimal(Decimal.dNegInf);
+    }
     //Get an initial guess for Halley's method
-    w = Decimal.ln(z.neg());  
+    w = Decimal.ln(z.neg());
   }
   //Halley's method; see 5.9 in [1]
 
   for (let i = 0; i < 100; ++i) {
     ew = w.neg().exp();
     wewz = w.sub(z.mul(ew));
-    wn = w.sub(wewz.div(w.add(1).sub(w.add(2).mul(wewz).div(Decimal.mul(2, w).add(2)))));
+    wn = w.sub(
+      wewz.div(w.add(1).sub(w.add(2).mul(wewz).div(Decimal.mul(2, w).add(2)))),
+    );
     if (Decimal.abs(wn.sub(w)).lt(Decimal.abs(wn).mul(tol))) {
       return wn;
     } else {
@@ -389,11 +413,19 @@ export default class Decimal {
   /**
    * Represents positive infinity.
    */
-  public static readonly dInf = FC_NN(1, Number.POSITIVE_INFINITY, Number.POSITIVE_INFINITY);
+  public static readonly dInf = FC_NN(
+    1,
+    Number.POSITIVE_INFINITY,
+    Number.POSITIVE_INFINITY,
+  );
   /**
    * Represents negative infinity.
    */
-  public static readonly dNegInf = FC_NN(-1, Number.POSITIVE_INFINITY, Number.POSITIVE_INFINITY);
+  public static readonly dNegInf = FC_NN(
+    -1,
+    Number.POSITIVE_INFINITY,
+    Number.POSITIVE_INFINITY,
+  );
   /**
    * Represents the largest value a JavaScript number can have, which is approximately 1.79 * 10^308.
    */
@@ -407,11 +439,19 @@ export default class Decimal {
    * (Decimals larger than this are too big for pow/exp/log to affect, but tetrate/iteratedlog/slog can still affect them).
    * Approximately 10^^(9.007 * 10^15).
    */
-  public static readonly dLayerSafeMax = FC(1, Number.MAX_SAFE_INTEGER, EXP_LIMIT - 1);
+  public static readonly dLayerSafeMax = FC(
+    1,
+    Number.MAX_SAFE_INTEGER,
+    EXP_LIMIT - 1,
+  );
   /**
    * Represents the smallest Decimal where adding 1 to the layer is a safe operation. Approximately 1 / (10^^(9.007 * 10^15)).
    */
-  public static readonly dLayerSafeMin = FC(1, Number.MAX_SAFE_INTEGER, -(EXP_LIMIT - 1));
+  public static readonly dLayerSafeMin = FC(
+    1,
+    Number.MAX_SAFE_INTEGER,
+    -(EXP_LIMIT - 1),
+  );
   /**
    * Represents the largest finite value a Decimal can represent. Approximately 10^^(1.79 * 10^308).
    */
@@ -421,7 +461,9 @@ export default class Decimal {
    */
   public static readonly dLayerMin = FC(1, Number.MAX_VALUE, -(EXP_LIMIT - 1));
 
-  private static fromStringCache = new LRUCache<string, Decimal>(DEFAULT_FROM_STRING_CACHE_SIZE);
+  private static fromStringCache = new LRUCache<string, Decimal>(
+    DEFAULT_FROM_STRING_CACHE_SIZE,
+  );
 
   public sign = 0;
   public mag = 0;
@@ -521,28 +563,42 @@ export default class Decimal {
   /**
    * Turns the given components into a valid Decimal.
    */
-  public static fromComponents(sign: number, layer: number, mag: number): Decimal {
+  public static fromComponents(
+    sign: number,
+    layer: number,
+    mag: number,
+  ): Decimal {
     return new Decimal().fromComponents(sign, layer, mag);
   }
 
   /**
    * Turns the given components into a Decimal, but not necessarily a valid one (it's only valid if the components would already create a valid Decimal without normalization). Users of this library should not use this function.
    */
-  public static fromComponents_noNormalize(sign: number, layer: number, mag: number): Decimal {
+  public static fromComponents_noNormalize(
+    sign: number,
+    layer: number,
+    mag: number,
+  ): Decimal {
     return new Decimal().fromComponents_noNormalize(sign, layer, mag);
   }
 
   /**
    * Turns the mantissa and exponent into a valid Decimal with value mantissa * 10^exponent.
    */
-  public static fromMantissaExponent(mantissa: number, exponent: number): Decimal {
+  public static fromMantissaExponent(
+    mantissa: number,
+    exponent: number,
+  ): Decimal {
     return new Decimal().fromMantissaExponent(mantissa, exponent);
   }
 
   /**
    * Turns the mantissa and exponent into a Decimal, but not necessarily a valid one. Users of this library should not use this function.
    */
-  public static fromMantissaExponent_noNormalize(mantissa: number, exponent: number): Decimal {
+  public static fromMantissaExponent_noNormalize(
+    mantissa: number,
+    exponent: number,
+  ): Decimal {
     return new Decimal().fromMantissaExponent_noNormalize(mantissa, exponent);
   }
 
@@ -562,10 +618,13 @@ export default class Decimal {
 
   /**
    * Converts a string into a Decimal.
-   * 
+   *
    * If linearhyper4 is true, then strings like "10^^8.5" will use the linear approximation of tetration even for bases <= 10.
    */
-  public static fromString(value: string, linearhyper4: boolean = false): Decimal {
+  public static fromString(
+    value: string,
+    linearhyper4: boolean = false,
+  ): Decimal {
     return new Decimal().fromString(value, linearhyper4);
   }
 
@@ -771,7 +830,11 @@ export default class Decimal {
    * unless 'floored' is true, in which case it uses the "floored" modulo, which is closer to how modulo works in number theory.
    * These two forms of modulo are the same when only positive numbers are involved, but differ in how they work with negative numbers.
    */
-  public static mod(value: DecimalSource, other: DecimalSource, floored : boolean = false): Decimal {
+  public static mod(
+    value: DecimalSource,
+    other: DecimalSource,
+    floored: boolean = false,
+  ): Decimal {
     return D(value).mod(other, floored);
   }
 
@@ -781,7 +844,11 @@ export default class Decimal {
    * unless 'floored' is true, in which case it uses the "floored" modulo, which is closer to how modulo works in number theory.
    * These two forms of modulo are the same when only positive numbers are involved, but differ in how they work with negative numbers.
    */
-  public static modulo(value: DecimalSource, other: DecimalSource, floored : boolean = false): Decimal {
+  public static modulo(
+    value: DecimalSource,
+    other: DecimalSource,
+    floored: boolean = false,
+  ): Decimal {
     return D(value).modulo(other, floored);
   }
 
@@ -791,7 +858,11 @@ export default class Decimal {
    * unless 'floored' is true, in which case it uses the "floored" modulo, which is closer to how modulo works in number theory.
    * These two forms of modulo are the same when only positive numbers are involved, but differ in how they work with negative numbers.
    */
-  public static modular(value: DecimalSource, other: DecimalSource, floored : boolean = false): Decimal {
+  public static modular(
+    value: DecimalSource,
+    other: DecimalSource,
+    floored: boolean = false,
+  ): Decimal {
     return D(value).modular(other, floored);
   }
 
@@ -806,14 +877,20 @@ export default class Decimal {
    * Compares the absolute values of this and value.
    * Returns 1 if |'value'| > |'other'|, returns -1 if |'value'| < |'other'|, returns 0 if |'value'| == |'other'|.
    */
-  public static cmpabs(value: DecimalSource, other: DecimalSource): CompareResult {
+  public static cmpabs(
+    value: DecimalSource,
+    other: DecimalSource,
+  ): CompareResult {
     return D(value).cmpabs(other);
   }
 
   /**
    * Returns 1 if 'value' > 'other', returns -1 if 'value' < 'other', returns 0 if 'value' == 'other'.
    */
-  public static compare(value: DecimalSource, other: DecimalSource): CompareResult {
+  public static compare(
+    value: DecimalSource,
+    other: DecimalSource,
+  ): CompareResult {
     return D(value).cmp(other);
   }
 
@@ -921,7 +998,11 @@ export default class Decimal {
    * A combination of minimum and maximum: the value returned by clamp is normally 'value', but it won't go below 'min' and it won't go above 'max'.
    * Therefore, if 'value' < 'min', then 'min' is returned, and if 'value' > 'max', then 'max' is returned.
    */
-  public static clamp(value: DecimalSource, min: DecimalSource, max: DecimalSource): Decimal {
+  public static clamp(
+    value: DecimalSource,
+    min: DecimalSource,
+    max: DecimalSource,
+  ): Decimal {
     return D(value).clamp(min, max);
   }
 
@@ -949,7 +1030,7 @@ export default class Decimal {
   public static cmp_tolerance(
     value: DecimalSource,
     other: DecimalSource,
-    tolerance: number
+    tolerance: number,
   ): CompareResult {
     return D(value).cmp_tolerance(other, tolerance);
   }
@@ -964,7 +1045,7 @@ export default class Decimal {
   public static compare_tolerance(
     value: DecimalSource,
     other: DecimalSource,
-    tolerance: number
+    tolerance: number,
   ): CompareResult {
     return D(value).cmp_tolerance(other, tolerance);
   }
@@ -978,7 +1059,7 @@ export default class Decimal {
   public static eq_tolerance(
     value: DecimalSource,
     other: DecimalSource,
-    tolerance: number
+    tolerance: number,
   ): boolean {
     return D(value).eq_tolerance(other, tolerance);
   }
@@ -992,7 +1073,7 @@ export default class Decimal {
   public static equals_tolerance(
     value: DecimalSource,
     other: DecimalSource,
-    tolerance: number
+    tolerance: number,
   ): boolean {
     return D(value).eq_tolerance(other, tolerance);
   }
@@ -1006,7 +1087,7 @@ export default class Decimal {
   public static neq_tolerance(
     value: DecimalSource,
     other: DecimalSource,
-    tolerance: number
+    tolerance: number,
   ): boolean {
     return D(value).neq_tolerance(other, tolerance);
   }
@@ -1020,7 +1101,7 @@ export default class Decimal {
   public static notEquals_tolerance(
     value: DecimalSource,
     other: DecimalSource,
-    tolerance: number
+    tolerance: number,
   ): boolean {
     return D(value).notEquals_tolerance(other, tolerance);
   }
@@ -1035,7 +1116,7 @@ export default class Decimal {
   public static lt_tolerance(
     value: DecimalSource,
     other: DecimalSource,
-    tolerance: number
+    tolerance: number,
   ): boolean {
     return D(value).lt_tolerance(other, tolerance);
   }
@@ -1050,7 +1131,7 @@ export default class Decimal {
   public static lte_tolerance(
     value: DecimalSource,
     other: DecimalSource,
-    tolerance: number
+    tolerance: number,
   ): boolean {
     return D(value).lte_tolerance(other, tolerance);
   }
@@ -1065,7 +1146,7 @@ export default class Decimal {
   public static gt_tolerance(
     value: DecimalSource,
     other: DecimalSource,
-    tolerance: number
+    tolerance: number,
   ): boolean {
     return D(value).gt_tolerance(other, tolerance);
   }
@@ -1080,13 +1161,13 @@ export default class Decimal {
   public static gte_tolerance(
     value: DecimalSource,
     other: DecimalSource,
-    tolerance: number
+    tolerance: number,
   ): boolean {
     return D(value).gte_tolerance(other, tolerance);
   }
 
   /**
-   * "Positive log10": Returns the base-10 logarithm of nonnegative Decimals, but returns 0 for negative Decimals. 
+   * "Positive log10": Returns the base-10 logarithm of nonnegative Decimals, but returns 0 for negative Decimals.
    */
   public static pLog10(value: DecimalSource): Decimal {
     return D(value).pLog10();
@@ -1219,9 +1300,9 @@ export default class Decimal {
   /**
    *
    * Tetration: The result of exponentiating 'value' to 'value' 'height' times in a row.  https://en.wikipedia.org/wiki/Tetration
-   * 
+   *
    * If payload != 1, then this is 'iterated exponentiation', the result of exping 'payload' to base 'value' 'height' times. https://andydude.github.io/tetration/archives/tetration2/ident.html
-   * 
+   *
    * Works with negative and positive real heights. Tetration for non-integer heights does not have a single agreed-upon definition,
    * so this library uses an analytic approximation for bases <= 10, but it reverts to the linear approximation for bases > 10.
    * If you want to use the linear approximation even for bases <= 10, set the linear parameter to true.
@@ -1231,86 +1312,109 @@ export default class Decimal {
     value: DecimalSource,
     height = 2,
     payload: DecimalSource = FC_NN(1, 0, 1),
-    linear = false
+    linear = false,
   ): Decimal {
     return D(value).tetrate(height, payload, linear);
   }
 
   /**
    * Iterated exponentiation, the result of exping 'payload' to base 'value' 'height' times. https://andydude.github.io/tetration/archives/tetration2/ident.html
-   * 
+   *
    * Works with negative and positive real heights. Tetration for non-integer heights does not have a single agreed-upon definition,
    * so this library uses an analytic approximation for bases <= 10, but it reverts to the linear approximation for bases > 10.
    * If you want to use the linear approximation even for bases <= 10, set the linear parameter to true.
    * Analytic approximation is not currently supported for bases > 10.
-   * 
+   *
    * Identical to tetrate.
    */
-  public static iteratedexp(value: DecimalSource, height = 2, payload = FC_NN(1, 0, 1), linear = false): Decimal {
+  public static iteratedexp(
+    value: DecimalSource,
+    height = 2,
+    payload = FC_NN(1, 0, 1),
+    linear = false,
+  ): Decimal {
     return D(value).iteratedexp(height, payload, linear);
   }
 
   /**
    * iterated log/repeated log: The result of applying log(base) 'times' times in a row. Approximately equal to subtracting 'times' from the number's slog representation. Equivalent to tetrating to a negative height.
-   * 
+   *
    * Works with negative and positive real heights. Tetration for non-integer heights does not have a single agreed-upon definition,
    * so this library uses an analytic approximation for bases <= 10, but it reverts to the linear approximation for bases > 10.
    * If you want to use the linear approximation even for bases <= 10, set the linear parameter to true.
    * Analytic approximation is not currently supported for bases > 10.
    */
-  public static iteratedlog(value: DecimalSource, base: DecimalSource = 10, times = 1, linear = false): Decimal {
+  public static iteratedlog(
+    value: DecimalSource,
+    base: DecimalSource = 10,
+    times = 1,
+    linear = false,
+  ): Decimal {
     return D(value).iteratedlog(base, times, linear);
   }
 
   /**
    * Adds/removes layers from a Decimal, even fractional layers (e.g. its slog10 representation). Very similar to tetrate base 10 and iterated log base 10.
-   * 
+   *
    * Tetration for non-integer heights does not have a single agreed-upon definition,
    * so this library uses an analytic approximation for bases <= 10, but it reverts to the linear approximation for bases > 10.
    * If you want to use the linear approximation even for bases <= 10, set the linear parameter to true.
    * Analytic approximation is not currently supported for bases > 10.
    */
-  public static layeradd10(value: DecimalSource, diff: DecimalSource, linear = false): Decimal {
+  public static layeradd10(
+    value: DecimalSource,
+    diff: DecimalSource,
+    linear = false,
+  ): Decimal {
     return D(value).layeradd10(diff, linear);
   }
 
   /**
    * layeradd: like adding 'diff' to the number's slog(base) representation. Very similar to tetrate base 'base' and iterated log base 'base'.
-   * 
+   *
    * Tetration for non-integer heights does not have a single agreed-upon definition,
    * so this library uses an analytic approximation for bases <= 10, but it reverts to the linear approximation for bases > 10.
    * If you want to use the linear approximation even for bases <= 10, set the linear parameter to true.
    * Analytic approximation is not currently supported for bases > 10.
    */
-  public static layeradd(value: DecimalSource, diff: number, base : DecimalSource = 10, linear = false): Decimal {
+  public static layeradd(
+    value: DecimalSource,
+    diff: number,
+    base: DecimalSource = 10,
+    linear = false,
+  ): Decimal {
     return D(value).layeradd(diff, base, linear);
   }
 
   /**
    * Super-logarithm, one of tetration's inverses, tells you what size power tower you'd have to tetrate 'base' to to get 'value'. https://en.wikipedia.org/wiki/Super-logarithm
-   * 
+   *
    * By definition, will never be higher than 1.8e308 in break_eternity.js, since a power tower 1.8e308 numbers tall is the largest representable number.
-   * 
+   *
    * Accepts a number of iterations (default is 100), and use binary search to, after making an initial guess, hone in on the true value, assuming tetration as the ground truth.
-   * 
+   *
    * Tetration for non-integer heights does not have a single agreed-upon definition,
    * so this library uses an analytic approximation for bases <= 10, but it reverts to the linear approximation for bases > 10.
    * If you want to use the linear approximation even for bases <= 10, set the linear parameter to true.
    * Analytic approximation is not currently supported for bases > 10.
    */
-  public static slog(value: DecimalSource, base : DecimalSource = 10, linear = false): Decimal {
+  public static slog(
+    value: DecimalSource,
+    base: DecimalSource = 10,
+    linear = false,
+  ): Decimal {
     return D(value).slog(base, 100, linear);
   }
 
   /**
    * The Lambert W function, also called the omega function or product logarithm, is the solution W(x) === x*e^x.
    * https://en.wikipedia.org/wiki/Lambert_W_function
-   * 
+   *
    * This is a multi-valued function in the complex plane, but only two branches matter for real numbers: the "principal branch" W0, and the "non-principal branch" W_-1.
    * W_0 works for any number >= -1/e, but W_-1 only works for negative numbers >= -1/e.
    * The "principal" parameter, which is true by default, decides which branch we're looking for: W_0 is used if principal is true, W_-1 is used if principal is false.
    */
-  public static lambertw(value: DecimalSource, principal : boolean): Decimal {
+  public static lambertw(value: DecimalSource, principal: boolean): Decimal {
     return D(value).lambertw(principal);
   }
 
@@ -1323,7 +1427,7 @@ export default class Decimal {
 
   /**
    * Super-root, one of tetration's inverses - what number, tetrated to height 'degree', equals 'value'? https://en.wikipedia.org/wiki/Tetration#Super-root
-   * 
+   *
    * Only works with the linear approximation of tetration, as starting with analytic and then switching to linear would result in inconsistent behavior for super-roots.
    * This only matters for non-integer degrees.
    */
@@ -1334,47 +1438,54 @@ export default class Decimal {
   /**
    * Pentation/pentate: The result of tetrating 'height' times in a row. An absurdly strong operator - Decimal.pentate(2, 4.28) and Decimal.pentate(10, 2.37) are already too huge for break_eternity.js!
    * https://en.wikipedia.org/wiki/Pentation
-   * 
+   *
    * Tetration for non-integer heights does not have a single agreed-upon definition,
    * so this library uses an analytic approximation for bases <= 10, but it reverts to the linear approximation for bases > 10.
    * If you want to use the linear approximation even for bases <= 10, set the linear parameter to true.
    * Analytic approximation is not currently supported for bases > 10.
-   * 
+   *
    * For non-whole pentation heights, the linear approximation of pentation is always used, as there is no defined analytic approximation of pentation.
    */
   public static pentate(
     value: DecimalSource,
     height = 2,
     payload: DecimalSource = FC_NN(1, 0, 1),
-    linear = false
+    linear = false,
   ): Decimal {
     return D(value).pentate(height, payload, linear);
   }
 
   /**
    * Penta-logarithm, one of pentation's inverses, tells you what height you'd have to pentate 'base' to to get 'value'.
-   * 
+   *
    * Grows incredibly slowly. For bases above 2, you won't be seeing a result greater than 5 out of this function.
-   * 
+   *
    * Accepts a number of iterations (default is 100), and use binary search to, after making an initial guess, hone in on the true value, assuming pentation as the ground truth.
-   * 
+   *
    * Tetration for non-integer heights does not have a single agreed-upon definition,
    * so this library uses an analytic approximation for bases <= 10, but it reverts to the linear approximation for bases > 10.
    * If you want to use the linear approximation even for bases <= 10, set the linear parameter to true.
    * Analytic approximation is not currently supported for bases > 10.
-   * 
+   *
    * For non-whole pentation heights, the linear approximation of pentation is always used, as there is no defined analytic approximation of pentation.
    */
-  public static penta_log(value: DecimalSource, base : DecimalSource = 10, linear = false): Decimal {
+  public static penta_log(
+    value: DecimalSource,
+    base: DecimalSource = 10,
+    linear = false,
+  ): Decimal {
     return D(value).penta_log(base, 100, linear);
   }
 
   /**
    * Penta-root, one of pentation's inverses - what number, pentated to height 'degree', equals 'value'?
-   * 
+   *
    * Only works with the linear approximation of tetration, as starting with analytic and then switching to linear would result in inconsistent behavior for super-roots.
    */
-  public static linear_penta_root(value: DecimalSource, degree: number): Decimal {
+  public static linear_penta_root(
+    value: DecimalSource,
+    degree: number,
+  ): Decimal {
     return D(value).linear_penta_root(degree);
   }
 
@@ -1473,13 +1584,13 @@ export default class Decimal {
     resourcesAvailable: DecimalSource,
     priceStart: DecimalSource,
     priceRatio: DecimalSource,
-    currentOwned: DecimalSource
+    currentOwned: DecimalSource,
   ): Decimal {
     return this.affordGeometricSeries_core(
       D(resourcesAvailable),
       D(priceStart),
       D(priceRatio),
-      currentOwned
+      currentOwned,
     );
   }
   /**
@@ -1491,9 +1602,14 @@ export default class Decimal {
     numItems: DecimalSource,
     priceStart: DecimalSource,
     priceRatio: DecimalSource,
-    currentOwned: DecimalSource
+    currentOwned: DecimalSource,
   ): Decimal {
-    return this.sumGeometricSeries_core(numItems, D(priceStart), D(priceRatio), currentOwned);
+    return this.sumGeometricSeries_core(
+      numItems,
+      D(priceStart),
+      D(priceRatio),
+      currentOwned,
+    );
   }
   /**
    * If you're willing to spend 'resourcesAvailable' and want to buy something with additively
@@ -1505,13 +1621,13 @@ export default class Decimal {
     resourcesAvailable: DecimalSource,
     priceStart: DecimalSource,
     priceAdd: DecimalSource,
-    currentOwned: DecimalSource
+    currentOwned: DecimalSource,
   ): Decimal {
     return this.affordArithmeticSeries_core(
       D(resourcesAvailable),
       D(priceStart),
       D(priceAdd),
-      D(currentOwned)
+      D(currentOwned),
     );
   }
   /**
@@ -1524,9 +1640,14 @@ export default class Decimal {
     numItems: DecimalSource,
     priceStart: DecimalSource,
     priceAdd: DecimalSource,
-    currentOwned: DecimalSource
+    currentOwned: DecimalSource,
   ): Decimal {
-    return this.sumArithmeticSeries_core(D(numItems), D(priceStart), D(priceAdd), D(currentOwned));
+    return this.sumArithmeticSeries_core(
+      D(numItems),
+      D(priceStart),
+      D(priceAdd),
+      D(currentOwned),
+    );
   }
   /**
    * When comparing two purchases that cost (resource) and increase your resource/sec by (deltaRpS),
@@ -1538,7 +1659,7 @@ export default class Decimal {
   public static efficiencyOfPurchase(
     cost: DecimalSource,
     currentRpS: DecimalSource,
-    deltaRpS: DecimalSource
+    deltaRpS: DecimalSource,
   ): Decimal {
     return this.efficiencyOfPurchase_core(D(cost), D(currentRpS), D(deltaRpS));
   }
@@ -1560,7 +1681,8 @@ export default class Decimal {
     //pick a random layer
     const layer = Math.floor(Math.random() * (maxLayers + 1));
 
-    let randomexp = layer === 0 ? Math.random() * 616 - 308 : Math.random() * 16;
+    let randomexp =
+      layer === 0 ? Math.random() * 616 - 308 : Math.random() * 16;
     //10% of the time, make it a simple power of 10
     if (Math.random() > 0.9) {
       randomexp = Math.trunc(randomexp);
@@ -1577,7 +1699,7 @@ export default class Decimal {
     resourcesAvailable: Decimal,
     priceStart: Decimal,
     priceRatio: Decimal,
-    currentOwned: DecimalSource
+    currentOwned: DecimalSource,
   ): Decimal {
     const actualStart = priceStart.mul(priceRatio.pow(currentOwned));
     return Decimal.floor(
@@ -1586,7 +1708,7 @@ export default class Decimal {
         .mul(priceRatio.sub(1))
         .add(1)
         .log10()
-        .div(priceRatio.log10())
+        .div(priceRatio.log10()),
     );
   }
 
@@ -1594,7 +1716,7 @@ export default class Decimal {
     numItems: DecimalSource,
     priceStart: Decimal,
     priceRatio: Decimal,
-    currentOwned: DecimalSource
+    currentOwned: DecimalSource,
   ): Decimal {
     return priceStart
       .mul(priceRatio.pow(currentOwned))
@@ -1606,7 +1728,7 @@ export default class Decimal {
     resourcesAvailable: Decimal,
     priceStart: Decimal,
     priceAdd: Decimal,
-    currentOwned: Decimal
+    currentOwned: Decimal,
   ): Decimal {
     // n = (-(a-d/2) + sqrt((a-d/2)^2+2dS))/d
     // where a is actualStart, d is priceAdd and S is resourcesAvailable
@@ -1625,24 +1747,26 @@ export default class Decimal {
     numItems: Decimal,
     priceStart: Decimal,
     priceAdd: Decimal,
-    currentOwned: Decimal
+    currentOwned: Decimal,
   ): Decimal {
     const actualStart = priceStart.add(currentOwned.mul(priceAdd)); // (n/2)*(2*a+(n-1)*d)
 
-    return numItems.div(2).mul(actualStart.mul(2).plus(numItems.sub(1).mul(priceAdd)));
+    return numItems
+      .div(2)
+      .mul(actualStart.mul(2).plus(numItems.sub(1).mul(priceAdd)));
   }
 
   public static efficiencyOfPurchase_core(
     cost: Decimal,
     currentRpS: Decimal,
-    deltaRpS: Decimal
+    deltaRpS: Decimal,
   ): Decimal {
     return cost.div(currentRpS).add(cost.div(deltaRpS));
   }
 
   /**
    * Turns the Decimal into a valid Decimal. This function is meant for internal purposes - users of this library should not need to use normalize.
-   * 
+   *
    * Note: this function mutates the Decimal it is called on.
    */
   public normalize(): this {
@@ -1663,7 +1787,13 @@ export default class Decimal {
     */
 
     //Any 0 is totally 0
-    if (this.sign === 0 || (this.mag === 0 && this.layer === 0) || (this.mag === Number.NEGATIVE_INFINITY && this.layer > 0 && Number.isFinite(this.layer))) {
+    if (
+      this.sign === 0 ||
+      (this.mag === 0 && this.layer === 0) ||
+      (this.mag === Number.NEGATIVE_INFINITY &&
+        this.layer > 0 &&
+        Number.isFinite(this.layer))
+    ) {
       this.sign = 0;
       this.mag = 0;
       this.layer = 0;
@@ -1675,11 +1805,16 @@ export default class Decimal {
       this.mag = -this.mag;
       this.sign = -this.sign;
     }
-    
+
     //Handle infinities
-    if (this.mag === Number.POSITIVE_INFINITY || this.layer === Number.POSITIVE_INFINITY || this.mag === Number.NEGATIVE_INFINITY || this.layer === Number.NEGATIVE_INFINITY) {
-        this.mag = Number.POSITIVE_INFINITY;
-        this.layer = Number.POSITIVE_INFINITY;
+    if (
+      this.mag === Number.POSITIVE_INFINITY ||
+      this.layer === Number.POSITIVE_INFINITY ||
+      this.mag === Number.NEGATIVE_INFINITY ||
+      this.layer === Number.NEGATIVE_INFINITY
+    ) {
+      this.mag = Number.POSITIVE_INFINITY;
+      this.layer = Number.POSITIVE_INFINITY;
       return this;
     }
 
@@ -1720,7 +1855,11 @@ export default class Decimal {
       }
     }
 
-    if (Number.isNaN(this.sign) || Number.isNaN(this.layer) || Number.isNaN(this.mag)) {
+    if (
+      Number.isNaN(this.sign) ||
+      Number.isNaN(this.layer) ||
+      Number.isNaN(this.mag)
+    ) {
       this.sign = Number.NaN;
       this.layer = Number.NaN;
       this.mag = Number.NaN;
@@ -1731,7 +1870,7 @@ export default class Decimal {
 
   /**
    * Turns the given components into a valid Decimal.
-   * 
+   *
    * Note: this function mutates the Decimal it is called on.
    */
   public fromComponents(sign: number, layer: number, mag: number): this {
@@ -1745,10 +1884,14 @@ export default class Decimal {
 
   /**
    * Turns the given components into a Decimal, but not necessarily a valid one (it's only valid if the components would already create a valid Decimal without normalization). Users of this library should not use this function.
-   * 
+   *
    * Note: this function mutates the Decimal it is called on.
    */
-  public fromComponents_noNormalize(sign: number, layer: number, mag: number): this {
+  public fromComponents_noNormalize(
+    sign: number,
+    layer: number,
+    mag: number,
+  ): this {
     this.sign = sign;
     this.layer = layer;
     this.mag = mag;
@@ -1757,7 +1900,7 @@ export default class Decimal {
 
   /**
    * Turns the mantissa and exponent into a valid Decimal with value mantissa * 10^exponent.
-   * 
+   *
    * Note: this function mutates the Decimal it is called on.
    */
   public fromMantissaExponent(mantissa: number, exponent: number): this {
@@ -1772,10 +1915,13 @@ export default class Decimal {
 
   /**
    * Turns the mantissa and exponent into a Decimal, but not necessarily a valid one. Users of this library should not use this function.
-   * 
+   *
    * Note: this function mutates the Decimal it is called on.
    */
-  public fromMantissaExponent_noNormalize(mantissa: number, exponent: number): this {
+  public fromMantissaExponent_noNormalize(
+    mantissa: number,
+    exponent: number,
+  ): this {
     //The idea of 'normalizing' a break_infinity.js style Decimal doesn't really apply. So just do the same thing.
     this.fromMantissaExponent(mantissa, exponent);
     return this;
@@ -1783,7 +1929,7 @@ export default class Decimal {
 
   /**
    * Turns the Decimal that this function is called on into a deep copy of the provided value.
-   * 
+   *
    * Note: this function mutates the Decimal it is called on.
    */
   public fromDecimal(value: Decimal): this {
@@ -1795,7 +1941,7 @@ export default class Decimal {
 
   /**
    * Converts a floating-point number into a Decimal.
-   * 
+   *
    * Note: this function mutates the Decimal it is called on.
    */
   public fromNumber(value: number): this {
@@ -1808,9 +1954,9 @@ export default class Decimal {
 
   /**
    * Converts a string into a Decimal.
-   * 
+   *
    * If linearhyper4 is true, then strings like "10^^8.5" will use the linear approximation of tetration even for bases <= 10.
-   * 
+   *
    * Note: this function mutates the Decimal it is called on.
    */
   public fromString(value: string, linearhyper4: boolean = false): Decimal {
@@ -1824,16 +1970,16 @@ export default class Decimal {
     } else if (COMMAS_ARE_DECIMAL_POINTS) {
       value = value.replace(",", ".");
     }
-	
-	if (value.toLowerCase() === 'nan') {
-	  return this.fromDecimal(Decimal.dNaN);
-	}
-	if (value.toLowerCase() === 'infinity') {
-	  return this.fromDecimal(Decimal.dInf);
-	}
-	if (value.toLowerCase() === '-infinity') {
-	  return this.fromDecimal(Decimal.dNegInf);
-	}
+
+    if (value.toLowerCase() === "nan") {
+      return this.fromDecimal(Decimal.dNaN);
+    }
+    if (value.toLowerCase() === "infinity") {
+      return this.fromDecimal(Decimal.dInf);
+    }
+    if (value.toLowerCase() === "-infinity") {
+      return this.fromDecimal(Decimal.dNegInf);
+    }
 
     //Handle x^^^y format. Note that no linearhyper5 parameter is needed, as pentation has no analytic approximation.
     const pentationparts = value.split("^^^");
@@ -2011,7 +2157,7 @@ export default class Decimal {
       }
     } else if (ecount === 1) {
       //Very small numbers ("2e-3000" and so on) may look like valid floats but round to 0.
-	  //Additionally, small numbers (like 1e-308) look like valid floats but are starting to lose precision.
+      //Additionally, small numbers (like 1e-308) look like valid floats but are starting to lose precision.
       const numberAttempt = parseFloat(value);
       if (isFinite(numberAttempt) && Math.abs(numberAttempt) > 1e-307) {
         this.fromNumber(numberAttempt);
@@ -2040,15 +2186,23 @@ export default class Decimal {
           this.layer = parseFloat(layerstring);
           this.mag = parseFloat(newparts[1].substr(i + 1));
           // Handle invalid cases like (e^-8)1 and (e^10.5)1 by just calling tetrate
-          if (this.layer < 0 || (this.layer % 1 != 0)) {
-            const result = Decimal.tetrate(10, this.layer, this.mag, linearhyper4);
+          if (this.layer < 0 || this.layer % 1 != 0) {
+            const result = Decimal.tetrate(
+              10,
+              this.layer,
+              this.mag,
+              linearhyper4,
+            );
             this.sign = result.sign;
             this.layer = result.layer;
             this.mag = result.mag;
           }
           this.normalize();
           if (Decimal.fromStringCache.maxSize >= 1) {
-            Decimal.fromStringCache.set(originalValue, Decimal.fromDecimal(this));
+            Decimal.fromStringCache.set(
+              originalValue,
+              Decimal.fromDecimal(this),
+            );
           }
           return this;
         }
@@ -2125,7 +2279,7 @@ export default class Decimal {
 
   /**
    * The function used by new Decimal() to create a new Decimal. Accepts a DecimalSource: uses fromNumber if given a number, uses fromString if given a string, and uses fromDecimal if given a Decimal.
-   * 
+   *
    * Note: this function mutates the Decimal it is called on.
    */
   public fromValue(value: DecimalSource): Decimal {
@@ -2151,10 +2305,18 @@ export default class Decimal {
    * Returns the numeric value of the Decimal it's called on. Will return Infinity (or -Infinity for negatives) for Decimals that are larger than Number.MAX_VALUE.
    */
   public toNumber(): number {
-    if (this.mag === Number.POSITIVE_INFINITY && this.layer === Number.POSITIVE_INFINITY && this.sign === 1) {
+    if (
+      this.mag === Number.POSITIVE_INFINITY &&
+      this.layer === Number.POSITIVE_INFINITY &&
+      this.sign === 1
+    ) {
       return Number.POSITIVE_INFINITY;
     }
-    if (this.mag === Number.POSITIVE_INFINITY && this.layer === Number.POSITIVE_INFINITY && this.sign === -1) {
+    if (
+      this.mag === Number.POSITIVE_INFINITY &&
+      this.layer === Number.POSITIVE_INFINITY &&
+      this.sign === -1
+    ) {
       return Number.NEGATIVE_INFINITY;
     }
     if (!Number.isFinite(this.layer)) {
@@ -2209,7 +2371,10 @@ export default class Decimal {
     if (isNaN(this.layer) || isNaN(this.sign) || isNaN(this.mag)) {
       return "NaN";
     }
-    if (this.mag === Number.POSITIVE_INFINITY || this.layer === Number.POSITIVE_INFINITY) {
+    if (
+      this.mag === Number.POSITIVE_INFINITY ||
+      this.layer === Number.POSITIVE_INFINITY
+    ) {
       return this.sign === 1 ? "Infinity" : "-Infinity";
     }
 
@@ -2223,9 +2388,13 @@ export default class Decimal {
     } else {
       //layer 2+
       if (this.layer <= MAX_ES_IN_A_ROW) {
-        return (this.sign === -1 ? "-" : "") + "e".repeat(this.layer) + this.mag;
+        return (
+          (this.sign === -1 ? "-" : "") + "e".repeat(this.layer) + this.mag
+        );
       } else {
-        return (this.sign === -1 ? "-" : "") + "(e^" + this.layer + ")" + this.mag;
+        return (
+          (this.sign === -1 ? "-" : "") + "(e^" + this.layer + ")" + this.mag
+        );
       }
     }
   }
@@ -2269,18 +2438,24 @@ export default class Decimal {
       if ((this.mag < 1e21 && this.mag > 1e-7) || this.mag === 0) {
         return (this.sign * this.mag).toFixed(places);
       }
-      return decimalPlaces(this.m, places) + "e" + decimalPlaces(this.e, places);
+      return mantissaExponentWithDecimalPlaces(this.m, this.e, places);
     } else if (this.layer === 1) {
-      return decimalPlaces(this.m, places) + "e" + decimalPlaces(this.e, places);
+      return mantissaExponentWithDecimalPlaces(this.m, this.e, places);
     } else {
       //layer 2+
       if (this.layer <= MAX_ES_IN_A_ROW) {
         return (
-          (this.sign === -1 ? "-" : "") + "e".repeat(this.layer) + decimalPlaces(this.mag, places)
+          (this.sign === -1 ? "-" : "") +
+          "e".repeat(this.layer) +
+          decimalPlaces(this.mag, places)
         );
       } else {
         return (
-          (this.sign === -1 ? "-" : "") + "(e^" + this.layer + ")" + decimalPlaces(this.mag, places)
+          (this.sign === -1 ? "-" : "") +
+          "(e^" +
+          this.layer +
+          ")" +
+          decimalPlaces(this.mag, places)
         );
       }
     }
@@ -2358,7 +2533,8 @@ export default class Decimal {
    */
   public ceil(): Decimal {
     if (this.mag < 0) {
-      if (this.sign === 1) return FC_NN(1, 0, 1); //The ceiling function called on something tiny like 10^10^-100 should return 1, since 10^10^-100 is still greater than 0
+      if (this.sign === 1)
+        return FC_NN(1, 0, 1); //The ceiling function called on something tiny like 10^10^-100 should return 1, since 10^10^-100 is still greater than 0
       else return FC_NN(0, 0, 0);
     }
     if (this.sign === -1) return this.neg().floor().neg();
@@ -2388,7 +2564,10 @@ export default class Decimal {
     const decimal = D(value);
 
     //Infinity + -Infinity = NaN
-    if ((this.eq(Decimal.dInf) && decimal.eq(Decimal.dNegInf)) || (this.eq(Decimal.dNegInf) && decimal.eq(Decimal.dInf))) {
+    if (
+      (this.eq(Decimal.dInf) && decimal.eq(Decimal.dNegInf)) ||
+      (this.eq(Decimal.dNegInf) && decimal.eq(Decimal.dInf))
+    ) {
       return new Decimal(Decimal.dNaN);
     }
 
@@ -2409,7 +2588,11 @@ export default class Decimal {
     }
 
     //Special case - Adding a number to its negation produces 0, no matter how large.
-    if (this.sign === -decimal.sign && this.layer === decimal.layer && this.mag === decimal.mag) {
+    if (
+      this.sign === -decimal.sign &&
+      this.layer === decimal.layer &&
+      this.mag === decimal.mag
+    ) {
       return FC_NN(0, 0, 0);
     }
 
@@ -2447,7 +2630,11 @@ export default class Decimal {
       } else {
         const magdiff = Math.pow(10, Math.log10(a.mag) - b.mag);
         const mantissa = b.sign + a.sign * magdiff;
-        return FC(Math.sign(mantissa), 1, b.mag + Math.log10(Math.abs(mantissa)));
+        return FC(
+          Math.sign(mantissa),
+          1,
+          b.mag + Math.log10(Math.abs(mantissa)),
+        );
       }
     }
 
@@ -2457,7 +2644,11 @@ export default class Decimal {
       } else {
         const magdiff = Math.pow(10, a.mag - Math.log10(b.mag));
         const mantissa = b.sign + a.sign * magdiff;
-        return FC(Math.sign(mantissa), 1, Math.log10(b.mag) + Math.log10(Math.abs(mantissa)));
+        return FC(
+          Math.sign(mantissa),
+          1,
+          Math.log10(b.mag) + Math.log10(Math.abs(mantissa)),
+        );
       }
     }
 
@@ -2507,17 +2698,23 @@ export default class Decimal {
     const decimal = D(value);
 
     // Infinity * -Infinity = -Infinity
-    if ((this.eq(Decimal.dInf) && decimal.eq(Decimal.dNegInf)) || (this.eq(Decimal.dNegInf) && decimal.eq(Decimal.dInf))) {
+    if (
+      (this.eq(Decimal.dInf) && decimal.eq(Decimal.dNegInf)) ||
+      (this.eq(Decimal.dNegInf) && decimal.eq(Decimal.dInf))
+    ) {
       return new Decimal(Decimal.dNegInf);
     }
 
     //Infinity * 0 = NaN
-    if ((this.mag == Number.POSITIVE_INFINITY && decimal.eq(Decimal.dZero)) || (this.eq(Decimal.dZero) && this.mag == Number.POSITIVE_INFINITY)) {
+    if (
+      (this.mag == Number.POSITIVE_INFINITY && decimal.eq(Decimal.dZero)) ||
+      (this.eq(Decimal.dZero) && this.mag == Number.POSITIVE_INFINITY)
+    ) {
       return new Decimal(Decimal.dNaN);
     }
 
     // -Infinity * -Infinity = Infinity
-    if ((this.eq(Decimal.dNegInf) && decimal.eq(Decimal.dNegInf))) {
+    if (this.eq(Decimal.dNegInf) && decimal.eq(Decimal.dNegInf)) {
       return new Decimal(Decimal.dInf);
     }
 
@@ -2533,15 +2730,14 @@ export default class Decimal {
     if (this.sign === 0 || decimal.sign === 0) {
       return FC_NN(0, 0, 0);
     }
-	
-	//Special case - handle two small numbers.
-	if (this.layer === 0 && decimal.layer === 0)
-	{
-		let result = this.sign * this.mag * decimal.sign * decimal.mag;
-		if (Number.isFinite(result)) {
-			return new Decimal(result);
-		}
-	}
+
+    //Special case - handle two small numbers.
+    if (this.layer === 0 && decimal.layer === 0) {
+      let result = this.sign * this.mag * decimal.sign * decimal.mag;
+      if (Number.isFinite(result)) {
+        return new Decimal(result);
+      }
+    }
 
     //Special case - Multiplying a number by its own reciprocal yields +/- 1, no matter how large.
     if (this.layer === decimal.layer && this.mag === -decimal.mag) {
@@ -2554,7 +2750,8 @@ export default class Decimal {
     //Which number is bigger in terms of its multiplicative distance from 1?
     if (
       this.layer > decimal.layer ||
-      (this.layer == decimal.layer && Math.abs(this.mag) > Math.abs(decimal.mag))
+      (this.layer == decimal.layer &&
+        Math.abs(this.mag) > Math.abs(decimal.mag))
     ) {
       a = new Decimal(this);
       b = new Decimal(decimal);
@@ -2582,14 +2779,14 @@ export default class Decimal {
 
     if (a.layer === 2 && b.layer === 1) {
       const newmag = FC(Math.sign(a.mag), a.layer - 1, Math.abs(a.mag)).add(
-        FC(Math.sign(b.mag), b.layer - 1, Math.abs(b.mag))
+        FC(Math.sign(b.mag), b.layer - 1, Math.abs(b.mag)),
       );
       return FC(a.sign * b.sign, newmag.layer + 1, newmag.sign * newmag.mag);
     }
 
     if (a.layer === 2 && b.layer === 2) {
       const newmag = FC(Math.sign(a.mag), a.layer - 1, Math.abs(a.mag)).add(
-        FC(Math.sign(b.mag), b.layer - 1, Math.abs(b.mag))
+        FC(Math.sign(b.mag), b.layer - 1, Math.abs(b.mag)),
       );
       return FC(a.sign * b.sign, newmag.layer + 1, newmag.sign * newmag.mag);
     }
@@ -2616,16 +2813,15 @@ export default class Decimal {
    */
   public div(value: DecimalSource): Decimal {
     const decimal = D(value);
-	
-	//Special case - handle two small numbers.
-	if (this.layer === 0 && decimal.layer === 0)
-	{
-		let result = this.sign * this.mag / ( decimal.sign * decimal.mag );
-		if (Number.isFinite(result)) {
-			return new Decimal(result);
-		}
-	}
-	
+
+    //Special case - handle two small numbers.
+    if (this.layer === 0 && decimal.layer === 0) {
+      let result = (this.sign * this.mag) / (decimal.sign * decimal.mag);
+      if (Number.isFinite(result)) {
+        return new Decimal(result);
+      }
+    }
+
     return this.mul(decimal.recip());
   }
 
@@ -2656,11 +2852,9 @@ export default class Decimal {
   public recip(): Decimal {
     if (this.mag === 0) {
       return new Decimal(Decimal.dNaN);
-    } 
-    else if (this.mag === Number.POSITIVE_INFINITY) {
+    } else if (this.mag === Number.POSITIVE_INFINITY) {
       return FC_NN(0, 0, 0);
-    }
-    else if (this.layer === 0) {
+    } else if (this.layer === 0) {
       return FC(this.sign, 0, 1 / this.mag);
     } else {
       return FC(this.sign, this.layer, -this.mag);
@@ -2688,11 +2882,12 @@ export default class Decimal {
    * These two forms of modulo are the same when only positive numbers are involved, but differ in how they work with negative numbers.
    */
   //Taken from OmegaNum.js, with a couple touch-ups
-  public mod(value: DecimalSource, floored : boolean = false): Decimal {
+  public mod(value: DecimalSource, floored: boolean = false): Decimal {
     const vd = D(value);
     const decimal = vd.abs();
 
-    if (this.eq(Decimal.dZero) || decimal.eq(Decimal.dZero)) return FC_NN(0, 0, 0);
+    if (this.eq(Decimal.dZero) || decimal.eq(Decimal.dZero))
+      return FC_NN(0, 0, 0);
     if (floored) {
       let absmod = this.abs().mod(decimal);
       if ((this.sign == -1) != (vd.sign == -1)) absmod = vd.abs().sub(absmod);
@@ -2701,7 +2896,12 @@ export default class Decimal {
     const num_this = this.toNumber();
     const num_decimal = decimal.toNumber();
     //Special case: To avoid precision issues, if both numbers are valid JS numbers, just call % on those
-    if (isFinite(num_this) && isFinite(num_decimal) && num_this != 0 && num_decimal != 0) {
+    if (
+      isFinite(num_this) &&
+      isFinite(num_decimal) &&
+      num_this != 0 &&
+      num_decimal != 0
+    ) {
       return new Decimal(num_this % num_decimal);
     }
     if (this.sub(decimal).eq(this)) {
@@ -2722,7 +2922,7 @@ export default class Decimal {
    * unless 'floored' is true, in which case it uses the "floored" modulo, which is closer to how modulo works in number theory.
    * These two forms of modulo are the same when only positive numbers are involved, but differ in how they work with negative numbers.
    */
-  public modulo(value: DecimalSource, floored : boolean = false) : Decimal {
+  public modulo(value: DecimalSource, floored: boolean = false): Decimal {
     return this.mod(value, floored);
   }
 
@@ -2732,7 +2932,7 @@ export default class Decimal {
    * unless 'floored' is true, in which case it uses the "floored" modulo, which is closer to how modulo works in number theory.
    * These two forms of modulo are the same when only positive numbers are involved, but differ in how they work with negative numbers.
    */
-  public modular(value: DecimalSource, floored : boolean = false) : Decimal {
+  public modular(value: DecimalSource, floored: boolean = false): Decimal {
     return this.mod(value, floored);
   }
 
@@ -2799,7 +2999,11 @@ export default class Decimal {
    */
   public eq(value: DecimalSource): boolean {
     const decimal = D(value);
-    return this.sign === decimal.sign && this.layer === decimal.layer && this.mag === decimal.mag;
+    return (
+      this.sign === decimal.sign &&
+      this.layer === decimal.layer &&
+      this.mag === decimal.mag
+    );
   }
 
   /**
@@ -2924,7 +3128,10 @@ export default class Decimal {
    * For example, if you put in 1e-9, then any number closer to the
    * larger number than (larger number)*1e-9 will be considered equal.
    */
-  public compare_tolerance(value: DecimalSource, tolerance: number): CompareResult {
+  public compare_tolerance(
+    value: DecimalSource,
+    tolerance: number,
+  ): CompareResult {
     return this.cmp_tolerance(value, tolerance);
   }
 
@@ -2955,7 +3162,10 @@ export default class Decimal {
     if (this.layer < decimal.layer) {
       magA = f_maglog10(magA);
     }
-    return Math.abs(magA - magB) <= tolerance * Math.max(Math.abs(magA), Math.abs(magB));
+    return (
+      Math.abs(magA - magB) <=
+      tolerance * Math.max(Math.abs(magA), Math.abs(magB))
+    );
   }
 
   /**
@@ -3037,7 +3247,7 @@ export default class Decimal {
   }
 
   /**
-   * "Positive log10": Returns the base-10 logarithm of nonnegative Decimals, but returns 0 for negative Decimals. 
+   * "Positive log10": Returns the base-10 logarithm of nonnegative Decimals, but returns 0 for negative Decimals.
    */
   public pLog10(): Decimal {
     if (this.lt(Decimal.dZero)) {
@@ -3104,7 +3314,11 @@ export default class Decimal {
     } else if (this.layer === 1) {
       return FC(Math.sign(this.mag), 0, Math.abs(this.mag) * 3.321928094887362); //log2(10)
     } else if (this.layer === 2) {
-      return FC(Math.sign(this.mag), 1, Math.abs(this.mag) + 0.5213902276543247); //-log10(log10(2))
+      return FC(
+        Math.sign(this.mag),
+        1,
+        Math.abs(this.mag) + 0.5213902276543247,
+      ); //-log10(log10(2))
     } else {
       return FC(Math.sign(this.mag), this.layer - 1, Math.abs(this.mag));
     }
@@ -3121,7 +3335,11 @@ export default class Decimal {
     } else if (this.layer === 1) {
       return FC(Math.sign(this.mag), 0, Math.abs(this.mag) * 2.302585092994046); //ln(10)
     } else if (this.layer === 2) {
-      return FC(Math.sign(this.mag), 1, Math.abs(this.mag) + 0.36221568869946325); //log10(log10(e))
+      return FC(
+        Math.sign(this.mag),
+        1,
+        Math.abs(this.mag) + 0.36221568869946325,
+      ); //log10(log10(e))
     } else {
       return FC(Math.sign(this.mag), this.layer - 1, Math.abs(this.mag));
     }
@@ -3235,7 +3453,8 @@ export default class Decimal {
    */
   public root(value: DecimalSource): Decimal {
     const decimal = D(value);
-    if (this.lt(0) && decimal.mod(2, true).eq(1)) return this.neg().root(decimal).neg();
+    if (this.lt(0) && decimal.mod(2, true).eq(1))
+      return this.neg().root(decimal).neg();
     return this.pow(decimal.recip());
   }
 
@@ -3349,7 +3568,10 @@ export default class Decimal {
     } else if (this.layer === 1) {
       return FC(1, 2, Math.log10(this.mag) - 0.3010299956639812);
     } else {
-      const result = Decimal.div(FC_NN(this.sign, this.layer - 1, this.mag), FC_NN(1, 0, 2));
+      const result = Decimal.div(
+        FC_NN(this.sign, this.layer - 1, this.mag),
+        FC_NN(1, 0, 2),
+      );
       result.layer += 1;
       result.normalize();
       return result;
@@ -3367,23 +3589,29 @@ export default class Decimal {
    * Cube root: finds the Decimal X such that X^3 equals 'this'. Equivalent to X^(1/3).
    */
   public cbrt(): Decimal {
-    if (this.lt(0)) return this.neg().pow(1/3).neg();
+    if (this.lt(0))
+      return this.neg()
+        .pow(1 / 3)
+        .neg();
     return this.pow(1 / 3);
   }
-
 
   /**
    *
    * Tetration: The result of exponentiating 'this' to 'this' 'height' times in a row.  https://en.wikipedia.org/wiki/Tetration
-   * 
+   *
    * If payload != 1, then this is 'iterated exponentiation', the result of exping 'payload' to base 'this' 'height' times. https://andydude.github.io/tetration/archives/tetration2/ident.html
-   * 
+   *
    * Works with negative and positive real heights. Tetration for non-integer heights does not have a single agreed-upon definition,
    * so this library uses an analytic approximation for bases <= 10, but it reverts to the linear approximation for bases > 10.
    * If you want to use the linear approximation even for bases <= 10, set the linear parameter to true.
    * Analytic approximation is not currently supported for bases > 10.
    */
-  public tetrate(height = 2, payload: DecimalSource = FC_NN(1, 0, 1), linear = false): Decimal {
+  public tetrate(
+    height = 2,
+    payload: DecimalSource = FC_NN(1, 0, 1),
+    linear = false,
+  ): Decimal {
     //x^^1 == x
     if (height === 1) {
       return Decimal.pow(this, payload);
@@ -3404,7 +3632,10 @@ export default class Decimal {
     if (height === Number.POSITIVE_INFINITY) {
       const this_num = this.toNumber();
       //within the convergence range?
-      if (this_num <= 1.44466786100976613366 && this_num >= 0.06598803584531253708) {
+      if (
+        this_num <= 1.44466786100976613366 &&
+        this_num >= 0.06598803584531253708
+      ) {
         const negln = Decimal.ln(this).neg();
         //For bases above 1, b^x = x has two solutions. The lower solution is a stable equilibrium, the upper solution is an unstable equilibrium.
         let lower = negln.lambertw().div(negln);
@@ -3448,11 +3679,22 @@ export default class Decimal {
     height = Math.trunc(height);
     const fracheight = oldheight - height;
 
-    if (this.gt(Decimal.dZero) && (this.lt(1) || (this.lte(1.44466786100976613366) && payload.lte(Decimal.ln(this).neg().lambertw(false).div(Decimal.ln(this).neg())))) && (oldheight > 10000 || !linear)) {
+    if (
+      this.gt(Decimal.dZero) &&
+      (this.lt(1) ||
+        (this.lte(1.44466786100976613366) &&
+          payload.lte(
+            Decimal.ln(this).neg().lambertw(false).div(Decimal.ln(this).neg()),
+          ))) &&
+      (oldheight > 10000 || !linear)
+    ) {
       //similar to 0^^n, flip-flops between two values, converging slowly (or if it's below 0.06598803584531253708, never). So once again, the fractional part at the beginning will be a linear approximation (TODO: again pending knowledge of how to approximate better, although tbh I think it should in reality just be NaN)
       const limitheight = Math.min(10000, height);
       if (payload.eq(Decimal.dOne)) payload = this.pow(fracheight);
-      else if (this.lt(1)) payload = payload.pow(1 - fracheight).mul(this.pow(payload).pow(fracheight));
+      else if (this.lt(1))
+        payload = payload
+          .pow(1 - fracheight)
+          .mul(this.pow(payload).pow(fracheight));
       else payload = payload.layeradd(fracheight, this);
       for (let i = 0; i < limitheight; ++i) {
         const old_payload: Decimal = payload;
@@ -3476,7 +3718,9 @@ export default class Decimal {
         if (this.gt(10) || linear) {
           payload = this.pow(fracheight);
         } else {
-          payload = Decimal.fromNumber(Decimal.tetrate_critical(this.toNumber(), fracheight));
+          payload = Decimal.fromNumber(
+            Decimal.tetrate_critical(this.toNumber(), fracheight),
+          );
           //TODO: until the critical section grid can handle numbers below 2, scale them to the base
           //TODO: maybe once the critical section grid has very large bases, this math can be appropriate for them too? I'll think about it
           if (this.lt(2)) {
@@ -3486,11 +3730,11 @@ export default class Decimal {
       } else {
         if (this.eq(10)) {
           payload = payload.layeradd10(fracheight, linear);
-        }
-        else if (this.lt(1)) {
-          payload = payload.pow(1 - fracheight).mul(this.pow(payload).pow(fracheight));
-        } 
-        else {
+        } else if (this.lt(1)) {
+          payload = payload
+            .pow(1 - fracheight)
+            .mul(this.pow(payload).pow(fracheight));
+        } else {
           payload = payload.layeradd(fracheight, this, linear);
         }
       }
@@ -3504,7 +3748,11 @@ export default class Decimal {
       }
       //shortcut
       if (payload.layer - this.layer > 3) {
-        return FC_NN(payload.sign, payload.layer + (height - i - 1), payload.mag);
+        return FC_NN(
+          payload.sign,
+          payload.layer + (height - i - 1),
+          payload.mag,
+        );
       }
       //give up after 10000 iterations if nothing is happening
       if (i > 10000) {
@@ -3516,28 +3764,35 @@ export default class Decimal {
 
   /**
    * Iterated exponentiation, the result of exping 'payload' to base 'this' 'height' times. https://andydude.github.io/tetration/archives/tetration2/ident.html
-   * 
+   *
    * Works with negative and positive real heights. Tetration for non-integer heights does not have a single agreed-upon definition,
    * so this library uses an analytic approximation for bases <= 10, but it reverts to the linear approximation for bases > 10.
    * If you want to use the linear approximation even for bases <= 10, set the linear parameter to true.
    * Analytic approximation is not currently supported for bases > 10.
-   * 
+   *
    * Identical to tetrate.
    */
-  public iteratedexp(height = 2, payload = FC_NN(1, 0, 1), linear = false): Decimal {
+  public iteratedexp(
+    height = 2,
+    payload = FC_NN(1, 0, 1),
+    linear = false,
+  ): Decimal {
     return this.tetrate(height, payload, linear);
   }
 
-
   /**
    * iterated log/repeated log: The result of applying log(base) 'times' times in a row. Approximately equal to subtracting 'times' from the number's slog representation. Equivalent to tetrating to a negative height.
-   * 
+   *
    * Works with negative and positive real heights. Tetration for non-integer heights does not have a single agreed-upon definition,
    * so this library uses an analytic approximation for bases <= 10, but it reverts to the linear approximation for bases > 10.
    * If you want to use the linear approximation even for bases <= 10, set the linear parameter to true.
    * Analytic approximation is not currently supported for bases > 10.
    */
-  public iteratedlog(base: DecimalSource = 10, times = 1, linear = false): Decimal {
+  public iteratedlog(
+    base: DecimalSource = 10,
+    times = 1,
+    linear = false,
+  ): Decimal {
     if (times < 0) {
       return Decimal.tetrate(base, -times, this, linear);
     }
@@ -3569,7 +3824,8 @@ export default class Decimal {
     if (fraction > 0 && fraction < 1) {
       if (base.eq(10)) {
         result = result.layeradd10(-fraction, linear);
-      } else { //I have no clue what a fractional times on a base below 1 should even mean, so I'm not going to bother - just let it be NaN (TODO: come up with what the answer actually should be)
+      } else {
+        //I have no clue what a fractional times on a base below 1 should even mean, so I'm not going to bother - just let it be NaN (TODO: come up with what the answer actually should be)
         result = result.layeradd(-fraction, base, linear);
       }
     }
@@ -3579,48 +3835,48 @@ export default class Decimal {
 
   /**
    * Super-logarithm, one of tetration's inverses, tells you what size power tower you'd have to tetrate 'base' to to get 'this'. https://en.wikipedia.org/wiki/Super-logarithm
-   * 
+   *
    * By definition, will never be higher than 1.8e308 in break_eternity.js, since a power tower 1.8e308 numbers tall is the largest representable number.
-   * 
+   *
    * Accepts a number of iterations (default is 100), and use binary search to, after making an initial guess, hone in on the true value, assuming tetration as the ground truth.
-   * 
+   *
    * Tetration for non-integer heights does not have a single agreed-upon definition,
    * so this library uses an analytic approximation for bases <= 10, but it reverts to the linear approximation for bases > 10.
    * If you want to use the linear approximation even for bases <= 10, set the linear parameter to true.
    * Analytic approximation is not currently supported for bases > 10.
    */
-  public slog(base: DecimalSource = 10, iterations = 100, linear = false): Decimal {
+  public slog(
+    base: DecimalSource = 10,
+    iterations = 100,
+    linear = false,
+  ): Decimal {
     let step_size = 0.001;
     let has_changed_directions_once = false;
     let previously_rose = false;
     let result = this.slog_internal(base, linear).toNumber();
-    for (var i = 1; i < iterations; ++i)
-    {
+    for (var i = 1; i < iterations; ++i) {
       let new_decimal = new Decimal(base).tetrate(result, Decimal.dOne, linear);
       let currently_rose = new_decimal.gt(this);
-      if (i > 1)
-      {
-        if (previously_rose != currently_rose)
-        {
+      if (i > 1) {
+        if (previously_rose != currently_rose) {
           has_changed_directions_once = true;
         }
       }
       previously_rose = currently_rose;
-      if (has_changed_directions_once)
-      {
+      if (has_changed_directions_once) {
         step_size /= 2;
-      }
-      else
-      {
+      } else {
         step_size *= 2;
       }
       step_size = Math.abs(step_size) * (currently_rose ? -1 : 1);
       result += step_size;
-      if (step_size === 0) { break; }
+      if (step_size === 0) {
+        break;
+      }
     }
     return Decimal.fromNumber(result);
   }
-  
+
   public slog_internal(base: DecimalSource = 10, linear = false): Decimal {
     base = D(base);
 
@@ -3671,7 +3927,10 @@ export default class Decimal {
         result -= 1;
       } else if (copy.lte(Decimal.dOne)) {
         if (linear) return Decimal.fromNumber(result + copy.toNumber() - 1);
-        else return Decimal.fromNumber(result + Decimal.slog_critical(base.toNumber(), copy.toNumber()));
+        else
+          return Decimal.fromNumber(
+            result + Decimal.slog_critical(base.toNumber(), copy.toNumber()),
+          );
       } else {
         result += 1;
         copy = Decimal.log(copy, base);
@@ -3693,7 +3952,12 @@ export default class Decimal {
     return Decimal.critical_section(base, height, critical_tetr_values);
   }
 
-  public static critical_section(base: number, height: number, grid: number[][], linear = false): number {
+  public static critical_section(
+    base: number,
+    height: number,
+    grid: number[][],
+    linear = false,
+  ): number {
     //this part is simple at least, since it's just 0.1 to 0.9
     height *= 10;
     if (height < 0) {
@@ -3724,11 +3988,14 @@ export default class Decimal {
       } else if (critical_headers[i] < base && critical_headers[i + 1] > base) {
         // interpolate between this and the next
         const basefrac =
-          (base - critical_headers[i]) / (critical_headers[i + 1] - critical_headers[i]);
+          (base - critical_headers[i]) /
+          (critical_headers[i + 1] - critical_headers[i]);
         lower =
-          grid[i][Math.floor(height)] * (1 - basefrac) + grid[i + 1][Math.floor(height)] * basefrac;
+          grid[i][Math.floor(height)] * (1 - basefrac) +
+          grid[i + 1][Math.floor(height)] * basefrac;
         upper =
-          grid[i][Math.ceil(height)] * (1 - basefrac) + grid[i + 1][Math.ceil(height)] * basefrac;
+          grid[i][Math.ceil(height)] * (1 - basefrac) +
+          grid[i + 1][Math.ceil(height)] * basefrac;
         break;
       }
     }
@@ -3736,19 +4003,20 @@ export default class Decimal {
     //improvement - you get more accuracy (especially around 0.9-1.0) by doing log, then frac, then powing the result
     //(we could pre-log the lookup table, but then fractional bases would get Weird)
     //also, use old linear for slog (values 0 or less in critical section). maybe something else is better but haven't thought about what yet
-    if (lower <= 0 || upper <= 0)
-    {
+    if (lower <= 0 || upper <= 0) {
       return lower * (1 - frac) + upper * frac;
-    }
-    else
-    {
-      return Math.pow(base, (Math.log(lower)/Math.log(base)) * (1 - frac) + (Math.log(upper)/Math.log(base)) * frac );
+    } else {
+      return Math.pow(
+        base,
+        (Math.log(lower) / Math.log(base)) * (1 - frac) +
+          (Math.log(upper) / Math.log(base)) * frac,
+      );
     }
   }
 
   /**
    * Adds/removes layers from a Decimal, even fractional layers (e.g. its slog10 representation). Very similar to tetrate base 10 and iterated log base 10.
-   * 
+   *
    * Tetration for non-integer heights does not have a single agreed-upon definition,
    * so this library uses an analytic approximation for bases <= 10, but it reverts to the linear approximation for bases > 10.
    * If you want to use the linear approximation even for bases <= 10, set the linear parameter to true.
@@ -3823,7 +4091,7 @@ export default class Decimal {
 
   /**
    * layeradd: like adding 'diff' to the number's slog(base) representation. Very similar to tetrate base 'base' and iterated log base 'base'.
-   * 
+   *
    * Tetration for non-integer heights does not have a single agreed-upon definition,
    * so this library uses an analytic approximation for bases <= 10, but it reverts to the linear approximation for bases > 10.
    * If you want to use the linear approximation even for bases <= 10, set the linear parameter to true.
@@ -3855,9 +4123,18 @@ export default class Decimal {
     } else if (!Number.isFinite(slogdest)) {
       return new Decimal(Decimal.dNaN);
     } else if (slogdest >= -1) {
-      return Decimal.log(Decimal.tetrate(base, slogdest + 1, Decimal.dOne, linear), base);
+      return Decimal.log(
+        Decimal.tetrate(base, slogdest + 1, Decimal.dOne, linear),
+        base,
+      );
     } else {
-      return Decimal.log(Decimal.log(Decimal.tetrate(base, slogdest + 2, Decimal.dOne, linear), base), base);
+      return Decimal.log(
+        Decimal.log(
+          Decimal.tetrate(base, slogdest + 2, Decimal.dOne, linear),
+          base,
+        ),
+        base,
+      );
     }
   }
 
@@ -3868,17 +4145,22 @@ export default class Decimal {
    * 0 means we're below the lower solution of b^x = x, and so the normal slog is used.
    * 1 means we're between the two solutions of b^x = x, with the geometric mean of the two solutions arbitrarily chosen to be the value with a slog of 0.
    * 2 means we're above the upper solution of b^x = x, with (upper solution * 2) arbitrarily chosen to be the value with a slog of 0.
-   * 
+   *
    * The values returned by this function don't really have much mathematical meaning, but the difference between two values does.
    * Therefore, this function is kept private, but it's used for layeradd on these small bases.
    */
-  private static excess_slog(value : DecimalSource, base : DecimalSource, linear = false) : [Decimal, 0 | 1 | 2] {
+  private static excess_slog(
+    value: DecimalSource,
+    base: DecimalSource,
+    linear = false,
+  ): [Decimal, 0 | 1 | 2] {
     value = D(value);
     base = D(base);
     let baseD = base;
     base = base.toNumber();
     if (base == 1 || base <= 0) return [new Decimal(Decimal.dNaN), 0];
-    if (base > 1.44466786100976613366) return [value.slog(base, 100, linear), 0];
+    if (base > 1.44466786100976613366)
+      return [value.slog(base, 100, linear), 0];
     const negln = Decimal.ln(base).neg();
     let lower = negln.lambertw().div(negln);
     let upper = Decimal.dInf;
@@ -3910,8 +4192,7 @@ export default class Decimal {
           payload = payload.log(base);
           estimate = estimate - 1;
         }
-      }
-      else if (value.lt(slogzero)) {
+      } else if (value.lt(slogzero)) {
         let payload = slogzero;
         estimate = 0;
         while (payload.gt(value)) {
@@ -3923,16 +4204,17 @@ export default class Decimal {
       let tested = 0;
       let step_size = 0.5;
       let towertop = slogzero;
-      let guess : Decimal = Decimal.dZero;
+      let guess: Decimal = Decimal.dZero;
       while (step_size > 1e-16) {
         tested = fracheight + step_size;
-        towertop = slogzero.pow(1 - tested).mul(slogone.pow(tested)) //Weighted geometric average
+        towertop = slogzero.pow(1 - tested).mul(slogone.pow(tested)); //Weighted geometric average
         guess = Decimal.iteratedexp(base, estimate, towertop);
         if (guess.eq(value)) return [new Decimal(estimate + tested), 2];
         else if (guess.lt(value)) fracheight += step_size;
         step_size /= 2;
       }
-      if (guess.neq_tolerance(value, 1e-7)) return [new Decimal(Decimal.dNaN), 0];
+      if (guess.neq_tolerance(value, 1e-7))
+        return [new Decimal(Decimal.dNaN), 0];
       return [new Decimal(estimate + fracheight), 2];
     }
     if (value.lt(upper) && value.gt(lower)) {
@@ -3951,8 +4233,7 @@ export default class Decimal {
           payload = payload.log(base);
           estimate = estimate - 1;
         }
-      }
-      else if (value.gt(slogzero)) {
+      } else if (value.gt(slogzero)) {
         let payload = slogzero;
         estimate = 0;
         while (payload.lt(value)) {
@@ -3964,16 +4245,17 @@ export default class Decimal {
       let tested = 0;
       let step_size = 0.5;
       let towertop = slogzero;
-      let guess : Decimal = Decimal.dZero;
+      let guess: Decimal = Decimal.dZero;
       while (step_size > 1e-16) {
         tested = fracheight + step_size;
-        towertop = slogzero.pow(1 - tested).mul(slogone.pow(tested)) //Weighted geometric average
+        towertop = slogzero.pow(1 - tested).mul(slogone.pow(tested)); //Weighted geometric average
         guess = Decimal.iteratedexp(base, estimate, towertop);
         if (guess.eq(value)) return [new Decimal(estimate + tested), 1];
         else if (guess.gt(value)) fracheight += step_size;
         step_size /= 2;
       }
-      if (guess.neq_tolerance(value, 1e-7)) return [new Decimal(Decimal.dNaN), 0];
+      if (guess.neq_tolerance(value, 1e-7))
+        return [new Decimal(Decimal.dNaN), 0];
       return [new Decimal(estimate + fracheight), 1];
     }
     throw new Error("Unhandled behavior in excess_slog");
@@ -3982,7 +4264,7 @@ export default class Decimal {
   /**
    * The Lambert W function, also called the omega function or product logarithm, is the solution W(x) === x*e^x.
    * https://en.wikipedia.org/wiki/Lambert_W_function
-   * 
+   *
    * This is a multi-valued function in the complex plane, but only two branches matter for real numbers: the "principal branch" W0, and the "non-principal branch" W_-1.
    * W_0 works for any number >= -1/e, but W_-1 only works for nonpositive numbers >= -1/e.
    * The "principal" parameter, which is true by default, decides which branch we're looking for: W_0 is used if principal is true, W_-1 is used if principal is false.
@@ -3991,8 +4273,7 @@ export default class Decimal {
   public lambertw(principal = true): Decimal {
     if (this.lt(-0.3678794411710499)) {
       return new Decimal(Decimal.dNaN); //complex
-    }
-    else if (principal) {
+    } else if (principal) {
       if (this.abs().lt("1e-300")) return new Decimal(this);
       else if (this.mag < 0) {
         return Decimal.fromNumber(f_lambertw(this.toNumber()));
@@ -4000,21 +4281,21 @@ export default class Decimal {
         return Decimal.fromNumber(f_lambertw(this.sign * this.mag));
       } else if (this.lt("eee15")) {
         return d_lambertw(this);
-      } else { // Numbers this large would sometimes fail to converge using d_lambertw, and at this size this.ln() is close enough
+      } else {
+        // Numbers this large would sometimes fail to converge using d_lambertw, and at this size this.ln() is close enough
         return this.ln();
       }
-    }
-    else {
+    } else {
       if (this.sign === 1) {
         return new Decimal(Decimal.dNaN); //complex
       }
       if (this.layer === 0) {
-        return Decimal.fromNumber(f_lambertw(this.sign * this.mag, 1e-10, false));
-      }
-      else if (this.layer == 1) {
+        return Decimal.fromNumber(
+          f_lambertw(this.sign * this.mag, 1e-10, false),
+        );
+      } else if (this.layer == 1) {
         return d_lambertw(this, 1e-10, false);
-      }
-      else {
+      } else {
         return this.neg().recip().lambertw().neg();
       }
     }
@@ -4029,13 +4310,13 @@ export default class Decimal {
 
   /**
    * Super-root, one of tetration's inverses - what number, tetrated to height 'degree', equals 'this'? https://en.wikipedia.org/wiki/Tetration#Super-root
-   * 
+   *
    * Only works with the linear approximation of tetration, as starting with analytic and then switching to linear would result in inconsistent behavior for super-roots.
    * This only matters for non-integer degrees.
    */
   //Another reason this doesn't support analytic approximation because I don't know the structure of non-linear tetrations for inputs < 1
   //TODO: Optimize this like how slog is optimized (if it isn't already)
-  public linear_sroot(degree: number) : Decimal {
+  public linear_sroot(degree: number): Decimal {
     //1st-degree super root just returns its input
     if (degree == 1) {
       return this;
@@ -4063,8 +4344,7 @@ export default class Decimal {
       const this_num = this.toNumber();
       if (this_num < Math.E && this_num > _EXPN1) {
         return this.pow(this.recip());
-      }
-      else {
+      } else {
         return new Decimal(Decimal.dNaN);
       }
     }
@@ -4102,7 +4382,12 @@ export default class Decimal {
       let loopGoing = true;
       while (loopGoing) {
         guess = lower.add(upper).div(2);
-        if (Decimal.iteratedexp(10, layer, guess, true).tetrate(degree, 1, true).gt(this)) upper = guess;
+        if (
+          Decimal.iteratedexp(10, layer, guess, true)
+            .tetrate(degree, 1, true)
+            .gt(this)
+        )
+          upper = guess;
         else lower = guess;
         if (guess.eq(previous)) loopGoing = false;
         else previous = guess;
@@ -4137,7 +4422,7 @@ export default class Decimal {
       let distance = Decimal.dZero;
       let prevPoint = upperBound;
       let nextPoint = upperBound;
-      let evenDegree = (Math.ceil(degree) % 2 == 0);
+      let evenDegree = Math.ceil(degree) % 2 == 0;
       let range = 0;
       let lastValid = FC(1, 10, 1);
       let infLoopDetector = false;
@@ -4158,22 +4443,37 @@ export default class Decimal {
         infLoopDetector = false;
         while (upper.neq(lower)) {
           previousUpper = upper;
-          if (upper.pow10().recip().tetrate(degree, 1, true).eq(1) && upper.pow10().recip().lt(0.4)) {
+          if (
+            upper.pow10().recip().tetrate(degree, 1, true).eq(1) &&
+            upper.pow10().recip().lt(0.4)
+          ) {
             upperBound = upper.pow10().recip();
             prevPoint = upper.pow10().recip();
             nextPoint = upper.pow10().recip();
             distance = Decimal.dZero;
             range = -1; //This would cause problems with degree < 1 in the linear approximation... but those are already covered as a special case
             if (stage == 3) lastValid = upper;
-          }
-          else if (upper.pow10().recip().tetrate(degree, 1, true).eq(upper.pow10().recip()) && !evenDegree && upper.pow10().recip().lt(0.4)) {
+          } else if (
+            upper
+              .pow10()
+              .recip()
+              .tetrate(degree, 1, true)
+              .eq(upper.pow10().recip()) &&
+            !evenDegree &&
+            upper.pow10().recip().lt(0.4)
+          ) {
             upperBound = upper.pow10().recip();
             prevPoint = upper.pow10().recip();
             nextPoint = upper.pow10().recip();
             distance = Decimal.dZero;
             range = 0;
-          }
-          else if (upper.pow10().recip().tetrate(degree, 1, true).eq(upper.pow10().recip().mul(2).tetrate(degree, 1, true))) {
+          } else if (
+            upper
+              .pow10()
+              .recip()
+              .tetrate(degree, 1, true)
+              .eq(upper.pow10().recip().mul(2).tetrate(degree, 1, true))
+          ) {
             //If the upper bound is closer to zero than the next point with a discernable tetration, so surely it's in whichever range is closest to zero?
             //This won't happen in a strictly increasing tetration, as there x^^degree ~= x as x approaches zero
             upperBound = upper.pow10().recip();
@@ -4182,8 +4482,7 @@ export default class Decimal {
             distance = upperBound;
             if (evenDegree) range = -1;
             else range = 0;
-          }
-          else {
+          } else {
             //We want to use prevspan to find the "previous point" right before the upper bound and the "next point" right after the upper bound, as that will let us approximate derivatives
             prevspan = upper.mul(1.2e-16);
             upperBound = upper.pow10().recip();
@@ -4192,44 +4491,82 @@ export default class Decimal {
             nextPoint = upperBound.add(distance);
             //...but it's of no use to us while its tetration is equal to upper's tetration, so widen the difference until it's not
             //We add prevspan and subtract nextspan because, since upper is log10(recip(upper bound)), the upper bound gets smaller as upper gets larger and vice versa
-            while (prevPoint.tetrate(degree, 1, true).eq(upperBound.tetrate(degree, 1, true)) || nextPoint.tetrate(degree, 1, true).eq(upperBound.tetrate(degree, 1, true)) || prevPoint.gte(upperBound) || nextPoint.lte(upperBound)) {
+            while (
+              prevPoint
+                .tetrate(degree, 1, true)
+                .eq(upperBound.tetrate(degree, 1, true)) ||
+              nextPoint
+                .tetrate(degree, 1, true)
+                .eq(upperBound.tetrate(degree, 1, true)) ||
+              prevPoint.gte(upperBound) ||
+              nextPoint.lte(upperBound)
+            ) {
               prevspan = prevspan.mul(2);
               prevPoint = upper.add(prevspan).pow10().recip();
               distance = upperBound.sub(prevPoint);
               nextPoint = upperBound.add(distance);
             }
             if (
-              stage == 1 && (nextPoint.tetrate(degree, 1, true).gt(upperBound.tetrate(degree, 1, true)) && prevPoint.tetrate(degree, 1, true).gt(upperBound.tetrate(degree, 1, true)))
-              ||
-              stage == 3 && (nextPoint.tetrate(degree, 1, true).lt(upperBound.tetrate(degree, 1, true)) && prevPoint.tetrate(degree, 1, true).lt(upperBound.tetrate(degree, 1, true)))
-              ) {
-                lastValid = upper;
-              }
-            if (nextPoint.tetrate(degree, 1, true).lt(upperBound.tetrate(degree, 1, true))) {
+              (stage == 1 &&
+                nextPoint
+                  .tetrate(degree, 1, true)
+                  .gt(upperBound.tetrate(degree, 1, true)) &&
+                prevPoint
+                  .tetrate(degree, 1, true)
+                  .gt(upperBound.tetrate(degree, 1, true))) ||
+              (stage == 3 &&
+                nextPoint
+                  .tetrate(degree, 1, true)
+                  .lt(upperBound.tetrate(degree, 1, true)) &&
+                prevPoint
+                  .tetrate(degree, 1, true)
+                  .lt(upperBound.tetrate(degree, 1, true)))
+            ) {
+              lastValid = upper;
+            }
+            if (
+              nextPoint
+                .tetrate(degree, 1, true)
+                .lt(upperBound.tetrate(degree, 1, true))
+            ) {
               //Derivative is negative, so we're in decreasing range
               range = -1;
-            }
-            else if (evenDegree) {
+            } else if (evenDegree) {
               //No zero range, so we're in increasing range
               range = 1;
-            }
-            else if (stage == 3 && upper.gt_tolerance(minimum, 1e-8)) {
+            } else if (stage == 3 && upper.gt_tolerance(minimum, 1e-8)) {
               //We're already below the minimum, so we can't be in range 1
               range = 0;
-            }
-            else {
+            } else {
               //Number imprecision has left the second derivative somewhat untrustworthy, so we need to expand the bounds to ensure it's correct
-              while (prevPoint.tetrate(degree, 1, true).eq_tolerance(upperBound.tetrate(degree, 1, true), 1e-8) || nextPoint.tetrate(degree, 1, true).eq_tolerance(upperBound.tetrate(degree, 1, true), 1e-8) || prevPoint.gte(upperBound) || nextPoint.lte(upperBound)) {
+              while (
+                prevPoint
+                  .tetrate(degree, 1, true)
+                  .eq_tolerance(upperBound.tetrate(degree, 1, true), 1e-8) ||
+                nextPoint
+                  .tetrate(degree, 1, true)
+                  .eq_tolerance(upperBound.tetrate(degree, 1, true), 1e-8) ||
+                prevPoint.gte(upperBound) ||
+                nextPoint.lte(upperBound)
+              ) {
                 prevspan = prevspan.mul(2);
                 prevPoint = upper.add(prevspan).pow10().recip();
                 distance = upperBound.sub(prevPoint);
                 nextPoint = upperBound.add(distance);
               }
-              if (nextPoint.tetrate(degree, 1, true).sub(upperBound.tetrate(degree, 1, true)).lt(upperBound.tetrate(degree, 1, true).sub(prevPoint.tetrate(degree, 1, true)))) {
+              if (
+                nextPoint
+                  .tetrate(degree, 1, true)
+                  .sub(upperBound.tetrate(degree, 1, true))
+                  .lt(
+                    upperBound
+                      .tetrate(degree, 1, true)
+                      .sub(prevPoint.tetrate(degree, 1, true)),
+                  )
+              ) {
                 //Second derivative is negative, so we're in zero range
                 range = 0;
-              }
-              else {
+              } else {
                 //By process of elimination, we're in increasing range
                 range = 1;
               }
@@ -4240,30 +4577,36 @@ export default class Decimal {
             //The upper bound is too high
             if (lower.eq(FC(1, 10, 1))) {
               upper = upper.mul(2);
-            }
-            else {
+            } else {
               let cutOff = false;
-              if (infLoopDetector && ((range == 1 && stage == 1) || (range == -1 && stage == 3))) cutOff = true; //Avoids infinite loops from floating point imprecision
+              if (
+                infLoopDetector &&
+                ((range == 1 && stage == 1) || (range == -1 && stage == 3))
+              )
+                cutOff = true; //Avoids infinite loops from floating point imprecision
               upper = upper.add(lower).div(2);
               if (cutOff) break;
             }
-          }
-          else {
+          } else {
             if (lower.eq(FC(1, 10, 1))) {
               //We've now found an actual lower bound
               lower = upper;
               upper = upper.div(2);
-            }
-            else {
+            } else {
               //The upper bound is too low, meaning last time we decreased the upper bound, we should have gone to the other half of the new range instead
               let cutOff = false;
-              if (infLoopDetector && ((range == 1 && stage == 1) || (range == -1 && stage == 3))) cutOff = true; //Avoids infinite loops from floating point imprecision
+              if (
+                infLoopDetector &&
+                ((range == 1 && stage == 1) || (range == -1 && stage == 3))
+              )
+                cutOff = true; //Avoids infinite loops from floating point imprecision
               lower = lower.sub(difference);
               upper = upper.sub(difference);
               if (cutOff) break;
             }
           }
-          if (lower.sub(upper).div(2).abs().gt(difference.mul(1.5))) infLoopDetector = true;
+          if (lower.sub(upper).div(2).abs().gt(difference.mul(1.5)))
+            infLoopDetector = true;
           difference = lower.sub(upper).div(2).abs();
           if (upper.gt("1e18")) break;
           if (upper.eq(previousUpper)) break; //Another infinite loop catcher
@@ -4288,17 +4631,17 @@ export default class Decimal {
       while (loopGoing) {
         if (lower.eq(FC(1, 10, 1))) guess = upper.mul(2);
         else guess = lower.add(upper).div(2);
-        if (Decimal.pow(10, guess).recip().tetrate(degree, 1, true).gt(this)) upper = guess;
+        if (Decimal.pow(10, guess).recip().tetrate(degree, 1, true).gt(this))
+          upper = guess;
         else lower = guess;
         if (guess.eq(previous)) loopGoing = false;
         else previous = guess;
         if (upper.gt("1e18")) return new Decimal(Decimal.dNaN);
       }
       //using guess.neq(minimum) led to imprecision errors, so here's a fixed version of that
-      if (!(guess.eq_tolerance(minimum, 1e-15))) {
+      if (!guess.eq_tolerance(minimum, 1e-15)) {
         return guess.pow10().recip();
-      }
-      else {
+      } else {
         //If guess == minimum, we haven't actually found the super-root, the algorithm just kept going down trying to find a super-root that's not in the increasing range.
         //Check if the root is in the zero range.
         if (maximum.eq(FC(1, 10, 1))) {
@@ -4313,7 +4656,8 @@ export default class Decimal {
         while (loopGoing) {
           if (lower.eq(FC(1, 10, 1))) guess = upper.mul(2);
           else guess = lower.add(upper).div(2);
-          if (Decimal.pow(10, guess).recip().tetrate(degree, 1, true).gt(this)) upper = guess;
+          if (Decimal.pow(10, guess).recip().tetrate(degree, 1, true).gt(this))
+            upper = guess;
           else lower = guess;
           if (guess.eq(previous)) loopGoing = false;
           else previous = guess;
@@ -4328,12 +4672,12 @@ export default class Decimal {
    * This function takes a Decimal => Decimal function as its argument (or DecimalSource => Decimal, that's fine too),
    * and it returns a DecimalSource => Decimal function that's an inverse of the first one, which uses binary search to find its target.
    * The resulting function will call the original many times, so it may be noticably slower than the original.
-   * 
+   *
    * This function is only intended to be used on continuous, strictly increasing (or, using the decreasing parameter, strictly decreasing) functions.
    * Its resulting function may output erroneous results if the original function was not strictly increasing.
    * If the function is increasing but not strictly increasing, the inverse will, in ranges where the original function is constant, try to return the value closest to 0 out of the multiple correct values.
    * If the function is not continuous, the inverse should return the correct answer in cases where the given value is returned by some input to the original function, but it will return an erroneous result otherwise (the correct result would be to return NaN, but checking to ensure continuity is not implemented)
-   * 
+   *
    * @param func The Decimal => Decimal function to create an inverse function of.
    * @param decreasing This parameter is false by default. If this parameter is true, the original function should be strictly decreasing instead of strictly increasing.
    * @param iterations The amount of iterations that the inverse function runs before it gives up and returns whatever value it's found thus far. Default is 120, which should be enough to always be as precise as floating point allows.
@@ -4343,25 +4687,28 @@ export default class Decimal {
    * @param maxY If the input to the inverse function is above this value, the inverse function assumes the input is not in the range and returns NaN. Is Decimal.dLayerMax by default, which means all positive finite values are allowed but infinity is not.
    */
   public static increasingInverse(
-    func : (((value : DecimalSource) => Decimal) | ((value : Decimal) => Decimal)),
+    func: ((value: DecimalSource) => Decimal) | ((value: Decimal) => Decimal),
     decreasing = false,
     iterations = 120,
-    minX : DecimalSource = Decimal.dLayerMax.neg(),
-    maxX : DecimalSource = Decimal.dLayerMax,
-    minY : DecimalSource = Decimal.dLayerMax.neg(),
-    maxY : DecimalSource = Decimal.dLayerMax,
+    minX: DecimalSource = Decimal.dLayerMax.neg(),
+    maxX: DecimalSource = Decimal.dLayerMax,
+    minY: DecimalSource = Decimal.dLayerMax.neg(),
+    maxY: DecimalSource = Decimal.dLayerMax,
   ) {
-    return function(value : DecimalSource) : Decimal {
+    return function (value: DecimalSource): Decimal {
       value = new Decimal(value);
       minX = new Decimal(minX);
       maxX = new Decimal(maxX);
       minY = new Decimal(minY);
       maxY = new Decimal(maxY);
-      
-      if (value.isNan() || maxX.lt(minX) || value.lt(minY) || value.gt(maxY)) return new Decimal(Decimal.dNaN);
+
+      if (value.isNan() || maxX.lt(minX) || value.lt(minY) || value.gt(maxY))
+        return new Decimal(Decimal.dNaN);
 
       // Before actually doing the search, let's determine what range we're looking at. First-class function shenanigans incoming.
-      let rangeApply = function(value : DecimalSource){return new Decimal(value);}
+      let rangeApply = function (value: DecimalSource) {
+        return new Decimal(value);
+      };
       let currentCheck = true; // Checking whether the inverse is positive
       if (maxX.lt(0)) currentCheck = false;
       else if (minX.gt(0)) currentCheck = true;
@@ -4394,7 +4741,10 @@ export default class Decimal {
             if (decreasing) currentCheck = !currentCheck;
           }
           // If the inverse is between 1/e9e15 and 1/9e15, search through layer -1 numbers.
-          if (currentCheck) rangeApply = function(value : DecimalSource){return Decimal.pow(10, value).recip();}
+          if (currentCheck)
+            rangeApply = function (value: DecimalSource) {
+              return Decimal.pow(10, value).recip();
+            };
           else {
             // Checking whether the inverse is above 1/10^^9e15
             let limit = Decimal.tetrate(10, EXP_LIMIT);
@@ -4406,13 +4756,26 @@ export default class Decimal {
               if (decreasing) currentCheck = !currentCheck;
             }
             // If the inverse is between 1/10^^9e15 and 1/e9e15, search through reciprocals of negative layers themselves.
-            if (currentCheck) rangeApply = function(value : DecimalSource){return Decimal.tetrate(10, new Decimal(value).toNumber()).recip();}
+            if (currentCheck)
+              rangeApply = function (value: DecimalSource) {
+                return Decimal.tetrate(
+                  10,
+                  new Decimal(value).toNumber(),
+                ).recip();
+              };
             // If the inverse is below 1/10^^9e15, search through reciprocals of exponents of layers.
-            else rangeApply = function(value : DecimalSource){return (new Decimal(value).gt(Math.log10(Number.MAX_VALUE)) ? Decimal.dZero : Decimal.tetrate(10, Decimal.pow(10, value).toNumber()).recip())}
+            else
+              rangeApply = function (value: DecimalSource) {
+                return new Decimal(value).gt(Math.log10(Number.MAX_VALUE))
+                  ? Decimal.dZero
+                  : Decimal.tetrate(
+                      10,
+                      Decimal.pow(10, value).toNumber(),
+                    ).recip();
+              };
           }
-        }
-        else {
-          reciprocal = false
+        } else {
+          reciprocal = false;
           // Checking whether the inverse is below 9e15
           if (maxX.lt(EXP_LIMIT)) currentCheck = true;
           else if (minX.gt(EXP_LIMIT)) currentCheck = false;
@@ -4422,7 +4785,10 @@ export default class Decimal {
             if (decreasing) currentCheck = !currentCheck;
           }
           // If the inverse is between 1/9e15 and 9e15, search through direct (layer 0) numbers.
-          if (currentCheck) rangeApply = function(value : DecimalSource){return new Decimal(value);}
+          if (currentCheck)
+            rangeApply = function (value: DecimalSource) {
+              return new Decimal(value);
+            };
           else {
             // Checking whether the inverse is below e9e15
             let limit = Decimal.pow(10, EXP_LIMIT);
@@ -4434,7 +4800,10 @@ export default class Decimal {
               if (decreasing) currentCheck = !currentCheck;
             }
             // If the inverse is between 9e15 and e9e15, search through layer 1 numbers.
-            if (currentCheck) rangeApply = function(value : DecimalSource){return Decimal.pow(10, value);}
+            if (currentCheck)
+              rangeApply = function (value: DecimalSource) {
+                return Decimal.pow(10, value);
+              };
             else {
               // Checking whether the inverse is below 10^^9e15
               let limit = Decimal.tetrate(10, EXP_LIMIT);
@@ -4446,15 +4815,22 @@ export default class Decimal {
                 if (decreasing) currentCheck = !currentCheck;
               }
               // If the inverse is between e9e15 and 10^^9e15, search through layers themselves.
-              if (currentCheck) rangeApply = function(value : DecimalSource){return Decimal.tetrate(10, new Decimal(value).toNumber());}
+              if (currentCheck)
+                rangeApply = function (value: DecimalSource) {
+                  return Decimal.tetrate(10, new Decimal(value).toNumber());
+                };
               // If the inverse is above 10^^9e15, search through exponents of layers.
-              else rangeApply = function(value : DecimalSource){return (new Decimal(value).gt(Math.log10(Number.MAX_VALUE)) ? Decimal.dInf : Decimal.tetrate(10, Decimal.pow(10, value).toNumber()))}
+              else
+                rangeApply = function (value: DecimalSource) {
+                  return new Decimal(value).gt(Math.log10(Number.MAX_VALUE))
+                    ? Decimal.dInf
+                    : Decimal.tetrate(10, Decimal.pow(10, value).toNumber());
+                };
             }
           }
         }
-      }
-      else {
-        reciprocal = true
+      } else {
+        reciprocal = true;
         // Checking whether the inverse is above -1/9e15
         if (maxX.lt(-FIRST_NEG_LAYER)) currentCheck = false;
         else if (minX.gt(-FIRST_NEG_LAYER)) currentCheck = true;
@@ -4474,7 +4850,10 @@ export default class Decimal {
             if (decreasing) currentCheck = !currentCheck;
           }
           // If the inverse is between -1/e9e15 and -1/9e15, search through negatives of layer -1 numbers.
-          if (currentCheck) rangeApply = function(value : DecimalSource){return Decimal.pow(10, value).recip().neg();}
+          if (currentCheck)
+            rangeApply = function (value: DecimalSource) {
+              return Decimal.pow(10, value).recip().neg();
+            };
           else {
             // Checking whether the inverse is below -1/10^^9e15
             let limit = Decimal.tetrate(10, EXP_LIMIT).neg();
@@ -4486,12 +4865,23 @@ export default class Decimal {
               if (decreasing) currentCheck = !currentCheck;
             }
             // If the inverse is between -1/10^^9e15 and -1/e9e15, search through reciprocals of negative layers themselves.
-            if (currentCheck) rangeApply = function(value : DecimalSource){return Decimal.tetrate(10, new Decimal(value).toNumber()).recip().neg();}
+            if (currentCheck)
+              rangeApply = function (value: DecimalSource) {
+                return Decimal.tetrate(10, new Decimal(value).toNumber())
+                  .recip()
+                  .neg();
+              };
             // If the inverse is above -1/10^^9e15, search through exponents of reciprocals of negative layers.
-            else rangeApply = function(value : DecimalSource){return (new Decimal(value).gt(Math.log10(Number.MAX_VALUE)) ? Decimal.dZero : Decimal.tetrate(10, Decimal.pow(10, value).toNumber()).recip().neg())}
+            else
+              rangeApply = function (value: DecimalSource) {
+                return new Decimal(value).gt(Math.log10(Number.MAX_VALUE))
+                  ? Decimal.dZero
+                  : Decimal.tetrate(10, Decimal.pow(10, value).toNumber())
+                      .recip()
+                      .neg();
+              };
           }
-        }
-        else {
+        } else {
           reciprocal = false;
           // Checking whether the inverse is above -9e15
           if (maxX.lt(-EXP_LIMIT)) currentCheck = false;
@@ -4502,7 +4892,10 @@ export default class Decimal {
             if (decreasing) currentCheck = !currentCheck;
           }
           // If the inverse is between -1/9e15 and -9e15, search through negatives of direct (layer 0) numbers.
-          if (currentCheck) rangeApply = function(value : DecimalSource){return Decimal.neg(value);}
+          if (currentCheck)
+            rangeApply = function (value: DecimalSource) {
+              return Decimal.neg(value);
+            };
           else {
             // Checking whether the inverse is above -e9e15
             let limit = Decimal.pow(10, EXP_LIMIT).neg();
@@ -4514,7 +4907,10 @@ export default class Decimal {
               if (decreasing) currentCheck = !currentCheck;
             }
             // If the inverse is between -9e15 and -e9e15, search through negatives of layer 1 numbers.
-            if (currentCheck) rangeApply = function(value : DecimalSource){return Decimal.pow(10, value).neg();}
+            if (currentCheck)
+              rangeApply = function (value: DecimalSource) {
+                return Decimal.pow(10, value).neg();
+              };
             else {
               // Checking whether the inverse is above -10^^9e15
               let limit = Decimal.tetrate(10, EXP_LIMIT).neg();
@@ -4526,15 +4922,35 @@ export default class Decimal {
                 if (decreasing) currentCheck = !currentCheck;
               }
               // If the inverse is between e9e15 and 10^^9e15, search through negatives of layers themselves.
-              if (currentCheck) rangeApply = function(value : DecimalSource){return Decimal.tetrate(10, new Decimal(value).toNumber()).neg();}
+              if (currentCheck)
+                rangeApply = function (value: DecimalSource) {
+                  return Decimal.tetrate(
+                    10,
+                    new Decimal(value).toNumber(),
+                  ).neg();
+                };
               // If the inverse is below -10^^9e15, search through negatives of exponents of layers.
-              else rangeApply = function(value : DecimalSource){return (new Decimal(value).gt(Math.log10(Number.MAX_VALUE)) ? Decimal.dNegInf : Decimal.tetrate(10, Decimal.pow(10, value).toNumber()).neg())}
+              else
+                rangeApply = function (value: DecimalSource) {
+                  return new Decimal(value).gt(Math.log10(Number.MAX_VALUE))
+                    ? Decimal.dNegInf
+                    : Decimal.tetrate(
+                        10,
+                        Decimal.pow(10, value).toNumber(),
+                      ).neg();
+                };
             }
           }
         }
       }
-      let searchIncreasing = ((positive != reciprocal) != decreasing);
-      let comparative = searchIncreasing ? (function(a : DecimalSource, b : DecimalSource){return Decimal.gt(a, b)}) : (function(a : DecimalSource, b : DecimalSource){return Decimal.lt(a, b)});
+      let searchIncreasing = (positive != reciprocal) != decreasing;
+      let comparative = searchIncreasing
+        ? function (a: DecimalSource, b: DecimalSource) {
+            return Decimal.gt(a, b);
+          }
+        : function (a: DecimalSource, b: DecimalSource) {
+            return Decimal.lt(a, b);
+          };
 
       let step_size = 0.001;
       let has_changed_directions_once = false;
@@ -4543,8 +4959,7 @@ export default class Decimal {
       let appliedResult = Decimal.dOne;
       let oldresult = 0;
       let critical = false;
-      for (var i = 1; i < iterations; ++i)
-      {
+      for (var i = 1; i < iterations; ++i) {
         critical = false;
         oldresult = result;
         appliedResult = rangeApply(result);
@@ -4558,46 +4973,53 @@ export default class Decimal {
           critical = true;
         }
         let new_decimal = func(appliedResult);
-        if (new_decimal.eq(value) && !critical) { break; }
+        if (new_decimal.eq(value) && !critical) {
+          break;
+        }
         let currently_rose = comparative(new_decimal, value);
-        if (i > 1)
-        {
-          if (previously_rose != currently_rose)
-          {
+        if (i > 1) {
+          if (previously_rose != currently_rose) {
             has_changed_directions_once = true;
           }
         }
         previously_rose = currently_rose;
-        if (has_changed_directions_once)
-        {
+        if (has_changed_directions_once) {
           step_size /= 2;
-        }
-        else
-        {
+        } else {
           step_size *= 2;
         }
         // If the inverse is trying to increase when it's already at maxX, or it's trying to decrease when it's already at minX, it's going outside the domain, so return NaN.
-        if ((currently_rose != searchIncreasing && appliedResult.eq(maxX)) || (currently_rose == searchIncreasing && appliedResult.eq(minX))) return new Decimal(Decimal.dNaN);
+        if (
+          (currently_rose != searchIncreasing && appliedResult.eq(maxX)) ||
+          (currently_rose == searchIncreasing && appliedResult.eq(minX))
+        )
+          return new Decimal(Decimal.dNaN);
         step_size = Math.abs(step_size) * (currently_rose ? -1 : 1);
         result += step_size;
-        if (step_size === 0 || oldresult == result) { break; }
+        if (step_size === 0 || oldresult == result) {
+          break;
+        }
       }
       return rangeApply(result);
-    }
+    };
   }
 
   /**
    * Pentation/pentate: The result of tetrating 'height' times in a row. An absurdly strong operator - Decimal.pentate(2, 4.28) and Decimal.pentate(10, 2.37) are already too huge for break_eternity.js!
    * https://en.wikipedia.org/wiki/Pentation
-   * 
+   *
    * Tetration for non-integer heights does not have a single agreed-upon definition,
    * so this library uses an analytic approximation for bases <= 10, but it reverts to the linear approximation for bases > 10.
    * If you want to use the linear approximation even for bases <= 10, set the linear parameter to true.
    * Analytic approximation is not currently supported for bases > 10.
-   * 
+   *
    * For non-whole pentation heights, the linear approximation of pentation is always used, as there is no defined analytic approximation of pentation.
    */
-  public pentate(height = 2, payload: DecimalSource = FC_NN(1, 0, 1), linear = false): Decimal {
+  public pentate(
+    height = 2,
+    payload: DecimalSource = FC_NN(1, 0, 1),
+    linear = false,
+  ): Decimal {
     payload = new Decimal(payload);
     const oldheight = height;
     height = Math.floor(height);
@@ -4612,7 +5034,11 @@ export default class Decimal {
         payload = Decimal.fromNumber(fracheight);
       } else {
         // Despite calling penta_log, this is safe, as penta_log only calls pentation with payload 1.
-        return this.pentate(payload.penta_log(this, undefined, linear).plus(oldheight).toNumber(), 1, linear);
+        return this.pentate(
+          payload.penta_log(this, undefined, linear).plus(oldheight).toNumber(),
+          1,
+          linear,
+        );
       }
     }
 
@@ -4624,9 +5050,14 @@ export default class Decimal {
         ++i;
         // Under the linear approximation of pentation, if p is between 0 and 1, x^^^p == x^^p (which just equals x^p if tetration is also using the linear approximation)
         // ...and once both the base and payload are between 0 and 1, they'll both stay that way.
-        if (this.gt(0) && this.lte(1) && payload.gt(0) && payload.lte(1)) return this.tetrate(height - i, payload, linear);
+        if (this.gt(0) && this.lte(1) && payload.gt(0) && payload.lte(1))
+          return this.tetrate(height - i, payload, linear);
         // End early if it's settled on a limit. Bases close to 0 alternate between two possible values.
-        if (payload.eq(prevpayload) || (payload.eq(prevtwopayload) && (i % 2 == height % 2))) return payload.normalize();
+        if (
+          payload.eq(prevpayload) ||
+          (payload.eq(prevtwopayload) && i % 2 == height % 2)
+        )
+          return payload.normalize();
         //bail if we're NaN
         if (!isFinite(payload.layer) || !isFinite(payload.mag)) {
           return payload.normalize();
@@ -4636,8 +5067,7 @@ export default class Decimal {
           return payload;
         }
       }
-    }
-    else {
+    } else {
       // Repeated slog is sloooow, but that's what negative pentation height means. Since it's just calling slog repeatedly anyway (without any layer shortcuts), I see no reason to make this its own function (whereas iteratedlog makes sense to be its own function even though it's negative height tetrate).
       for (let i = 0; i < -height; ++i) {
         prevpayload = payload;
@@ -4660,16 +5090,16 @@ export default class Decimal {
 
   /**
    * Penta-logarithm, one of pentation's inverses, tells you what height you'd have to pentate 'base' to to get 'this'.
-   * 
+   *
    * Grows incredibly slowly. For bases above 2, you won't be seeing a result greater than 5 out of this function.
-   * 
+   *
    * Accepts a number of iterations (default is 100), and use binary search to, after making an initial guess, hone in on the true value, assuming pentation as the ground truth.
-   * 
+   *
    * Tetration for non-integer heights does not have a single agreed-upon definition,
    * so this library uses an analytic approximation for bases <= 10, but it reverts to the linear approximation for bases > 10.
    * If you want to use the linear approximation even for bases <= 10, set the linear parameter to true.
    * Analytic approximation is not currently supported for bases > 10.
-   * 
+   *
    * For non-whole pentation heights, the linear approximation of pentation is always used, as there is no defined analytic approximation of pentation.
    */
   // INCREDIBLY slow on numbers <= -1. Probably don't call it on those.
@@ -4691,7 +5121,7 @@ export default class Decimal {
       if (this.eq(limitcheck)) return new Decimal(Decimal.dNegInf);
       if (this.gt(limitcheck)) return new Decimal(Decimal.dNaN);
     }
-    
+
     // pentate runs through each tetration iteration anyway, so while we're narrowing down on the nearest integer it's faster to just check them one-by-one than to run through pentate every time
     if (this.gt(1)) {
       while (value.lt(this)) {
@@ -4702,8 +5132,7 @@ export default class Decimal {
           return new Decimal(Decimal.dNaN);
         }
       }
-    }
-    else {
+    } else {
       while (value.gt(this)) {
         result--;
         value = Decimal.slog(value, base, linear);
@@ -4720,17 +5149,19 @@ export default class Decimal {
       step_size = Math.abs(step_size) * (currently_rose ? -1 : 1);
       result += step_size;
       step_size /= 2;
-      if (step_size === 0) { break; }
+      if (step_size === 0) {
+        break;
+      }
     }
     return Decimal.fromNumber(result);
   }
 
   /**
    * Penta-root, one of pentation's inverses - what number, pentated to height 'degree', equals 'this'?
-   * 
+   *
    * Only works with the linear approximation of tetration, as starting with analytic and then switching to linear would result in inconsistent behavior for super-roots.
    */
-  public linear_penta_root(degree: number) : Decimal {
+  public linear_penta_root(degree: number): Decimal {
     //1st-degree super root just returns its input
     if (degree == 1) {
       return this;
@@ -4761,11 +5192,13 @@ export default class Decimal {
     ...and in the linear approximation, tetration with a height between 0 and 1 reduces to exponentiation of that height.
     Therefore, penta_root and sroot will return the same value. */
     if (this.lt(1)) {
-      return this.linear_sroot(degree)
+      return this.linear_sroot(degree);
     }
-    
+
     // Unlike with super-root, I'm not sure how to get a good upper bound here, so let's just call increasingInverse.
-    return (Decimal.increasingInverse(function(value : Decimal){return Decimal.pentate(value, degree, 1, true)}))(this);
+    return Decimal.increasingInverse(function (value: Decimal) {
+      return Decimal.pentate(value, degree, 1, true);
+    })(this);
   }
 
   // trig functions!
