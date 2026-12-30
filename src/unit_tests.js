@@ -19,6 +19,13 @@ var assert_eq_tolerance = function(error, a, b, precision = 1e-7)
   }
 }
 
+var test_from_string_commas = function()
+{
+  console.log("test_from_string_commas")
+  assert_eq_tolerance("1,000,000", Decimal.fromString("1,000,000"), 1000000)
+  assert_eq_tolerance("-1,234,567.5", Decimal.fromString("-1,234,567.5"), -1234567.5)
+}
+
 var test_tetrate_ground_truth = function()
 {
   console.log("test_tetrate_ground_truth")
@@ -545,6 +552,7 @@ var test_linear_penta_root = function()
 
 var all_tests = function()
 {
+  test_from_string_commas();
   test_tetrate_ground_truth();
   test_slog_ground_truth();
   test_tetrate_slog();
