@@ -1820,7 +1820,7 @@ export default class Decimal {
       return this.fromDecimal(cached);
     }
     if (IGNORE_COMMAS) {
-      value = value.replace(",", "");
+      value = value.replace(/,/g, "");
     } else if (COMMAS_ARE_DECIMAL_POINTS) {
       value = value.replace(",", ".");
     }
